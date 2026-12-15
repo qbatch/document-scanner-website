@@ -1,36 +1,68 @@
 ---
 import BrandMark from "./BrandMark.astro";
 import { site } from "../site.config";
-import { isActiveRoute, pathTo } from "../lib/paths";
+import { langNames, langs, htmlLang, type Lang } from "../data/i18n";
+import { content, directoryPath, landingPath } from "../data/topics";
 
+interface Props {
+  lang: Lang;
+  langPaths?: Partial<Record<Lang, string>>;
+}
+
+const { lang, langPaths } = Astro.props;
+const ui = content(lang).ui;
 const path = Astro.url.pathname;
 
 const links = [
-  { route: "/", label: "Home" },
-  { route: "/privacy", label: "Privacy" },
-  { route: "/support", label: "Support" },
+  { href: landingPath(lang), label: ui.navHome, active: path === landingPath(lang), home: true },
+  { href: directoryPath(lang), label: ui.navGuides, active: path.startsWith(directoryPath(lang)) },
+  { href: "/support/", label: ui.navSupport, active: path === "/support/" },
 ];
 ---
 
 <header class="site-header">
   <div class="container site-header__inner">
-    <a class="brand" href={pathTo("/")}>
+    <a class="brand" href={landingPath(lang)}>
       <BrandMark />
       <span class="brand__name">
-        {site.name}<span class="brand__tag">Document Scanner</span>
+        {site.name}<span class="brand__tag">{ui.brandTag}</span>
       </span>
     </a>
-    <nav aria-label="Primary">
+    <nav aria-label={ui.navLabel}>
       <ul class="site-nav">
         {
-          links.map(({ route, label }) => (
-            <li>
-              <a href={pathTo(route)} aria-current={isActiveRoute(path, route) ? "page" : undefined}>
+          links.map(({ href, label, active, home }) => (
+            <li class={home ? "site-nav__home" : undefined}>
+              <a href={href} aria-current={active ? "page" : undefined}>
                 {label}
               </a>
             </li>
           ))
         }
+        <li>
+          <details class="lang-menu">
+            <summary aria-label={ui.language}>
+              <span class="lang-menu__long">{langNames[lang]}</span>
+              <span class="lang-menu__short" aria-hidden="true">{lang.toUpperCase()}</span>
+            </summary>
+            <ul>
+              {
+                langs.map((code) => (
+                  <li>
+                    <a
+                      href={langPaths?.[code] ?? landingPath(code)}
+                      lang={htmlLang[code]}
+                      hreflang={htmlLang[code]}
+                      aria-current={code === lang ? "true" : undefined}
+                    >
+                      {langNames[code]}
+                    </a>
+                  </li>
+                ))
+              }
+            </ul>
+          </details>
+        </li>
       </ul>
     </nav>
   </div>

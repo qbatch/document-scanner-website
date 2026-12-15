@@ -1,0 +1,12 @@
+---
+import Landing from "../../components/Landing.astro";
+import { defaultLang, langs } from "../../data/i18n";
+
+export function getStaticPaths() {
+  return langs.filter((lang) => lang !== defaultLang).map((lang) => ({ params: { lang }, props: { lang } }));
+}
+
+const { lang } = Astro.props;
+---
+
+<Landing lang={lang} />

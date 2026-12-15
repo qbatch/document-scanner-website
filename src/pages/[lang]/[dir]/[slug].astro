@@ -1,0 +1,20 @@
+---
+import TopicPage from "../../../components/TopicPage.astro";
+import { defaultLang, guidesSegment, langs } from "../../../data/i18n";
+import { topic, topicIds } from "../../../data/topics";
+
+export function getStaticPaths() {
+  return langs
+    .filter((lang) => lang !== defaultLang)
+    .flatMap((lang) =>
+      topicIds.map((id) => ({
+        params: { lang, dir: guidesSegment[lang], slug: topic(id, lang).slug },
+        props: { lang, id },
+      })),
+    );
+}
+
+const { lang, id } = Astro.props;
+---
+
+<TopicPage id={id} lang={lang} />

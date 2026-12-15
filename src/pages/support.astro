@@ -1,12 +1,8 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ReaderSection from "../components/ReaderSection.astro";
-import { pageSeo, site, stores } from "../site.config";
-import { pathTo } from "../lib/paths";
-import { pageCanonical, webPageJsonLd } from "../lib/seo";
+import { site } from "../site.config";
 
-const seo = pageSeo.support;
-const jsonLd = webPageJsonLd(`${seo.title} · ${site.name}`, seo.description, pageCanonical("/support"));
 
 const toc = [
   { id: "requirements", label: "Requirements" },
@@ -21,7 +17,7 @@ const toc = [
 ];
 ---
 
-<BaseLayout title={seo.title} description={seo.description} jsonLd={jsonLd} narrow>
+<BaseLayout title="Help &amp; Support · PaperTidy" description="PaperTidy help: scan and import documents, create PDFs, fix common problems, and how to contact support." narrow>
   <article class="prose support-page">
     <header class="doc-header">
       <h1>Help &amp; Support</h1>
@@ -34,7 +30,7 @@ const toc = [
         device—no account required. Use the sections below or jump from the table of contents.
       </p>
       <div class="quick-links">
-        <a class="btn btn--secondary" href={pathTo("/privacy")}>Privacy Policy</a>
+        <a class="btn btn--secondary" href="/privacy/">Privacy Policy</a>
         <a class="btn btn--primary" href="#contact">Contact support</a>
       </div>
     </div>
@@ -54,7 +50,7 @@ const toc = [
       <div class="support-content">
         <ReaderSection id="requirements" title="Requirements">
           <ul>
-            <li><strong>iOS:</strong> {stores.ios.requirement}</li>
+            <li><strong>iOS:</strong> iOS 17.0 or later · iPhone or iPad</li>
             <li>Camera optional if you only use <strong>Import</strong> from your photo library</li>
           </ul>
         </ReaderSection>
@@ -91,6 +87,10 @@ const toc = [
           </p>
           <h3>Export or share a PDF</h3>
           <p>Open your document, run export, then choose share or save through the system sheet.</p>
+          <h3>Search, redact, lock, compress, merge and split</h3>
+          <p>
+            Step-by-step instructions for each tool and document type are in the <a href="/guides/">scanning guides</a>.
+          </p>
           <h3>Resume a draft</h3>
           <p><strong>Home</strong> may show <strong>Resume draft</strong> when a saved draft is available.</p>
           <h3>Delete documents</h3>
@@ -118,7 +118,7 @@ const toc = [
             optional anonymous usage analytics in <strong>Settings</strong>.
           </p>
           <p>
-            Full details: <a href={pathTo("/privacy")}>{site.name} Privacy Policy</a>. In-app copies live under{" "}
+            Full details: <a href="/privacy/">{site.name} Privacy Policy</a>. In-app copies live under{" "}
             <strong>Settings → Privacy Policy</strong>, <strong>Terms of Use</strong>, and <strong>Accessibility</strong>.
           </p>
         </ReaderSection>
@@ -135,7 +135,8 @@ const toc = [
 
         <ReaderSection id="limitations" title={`What ${site.name} does not do`} lede="This release—so expectations stay clear.">
           <ul>
-            <li><strong>No OCR</strong> — scanned PDFs are page images, not searchable text.</li>
+            <li><strong>No handwriting recognition</strong> — on-device text recognition is for printed text.</li>
+            <li><strong>No app lock</strong> — there is no Face ID or passcode lock inside {site.name}.</li>
             <li><strong>No automatic cloud sync</strong> — no PaperTidy account or server backup.</li>
             <li><strong>No export paywall</strong> for creating local PDFs in this release.</li>
           </ul>
@@ -182,7 +183,7 @@ const toc = [
 
         <ReaderSection id="contact" title="Contact us">
           <p>
-            For help, bugs, or feature requests, email the <strong>support address on the {stores.ios.name} listing</strong>.
+            For help, bugs, or feature requests, email the <strong>support address on the App Store listing</strong>.
           </p>
           <ul>
             <li><strong>Subject:</strong> <code>PaperTidy — Support</code> or <code>PaperTidy — Bug</code></li>
@@ -196,8 +197,8 @@ const toc = [
     </div>
 
     <nav class="prose-nav" aria-label="Related">
-      <a href={pathTo("/privacy")}>Privacy Policy</a>
-      <a href={pathTo("/")}>Back to home</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/">Back to home</a>
     </nav>
   </article>
 </BaseLayout>

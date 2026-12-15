@@ -2,33 +2,49 @@
 import "../styles/global.css";
 import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
-import SeoHead from "../components/SeoHead.astro";
-import { pageSeo, site } from "../site.config";
+import { site, siteOrigin } from "../site.config";
+import { defaultLang, htmlLang, ogLocale, type Lang } from "../data/i18n";
+import { content } from "../data/topics";
+
+interface Alternate {
+  hreflang: string;
+  href: string;
+}
 
 interface Props {
+  /** Full `<title>`. */
   title: string;
-  description?: string;
+  description: string;
+  lang?: Lang;
   narrow?: boolean;
-  ogType?: "website" | "article";
   noindex?: boolean;
-  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  /** hreflang set; omit on pages that exist in one language only. */
+  alternates?: Alternate[];
+  /** Same page in each language, for the header's language menu. */
+  langPaths?: Partial<Record<Lang, string>>;
+  jsonLd?: Record<string, unknown>[];
 }
 
 const {
   title,
-  description = site.description,
+  description,
+  lang = defaultLang,
   narrow = false,
-  ogType = "website",
   noindex = false,
-  jsonLd,
+  alternates = [],
+  langPaths,
+  jsonLd = [],
 } = Astro.props;
 
-const isHome = title === site.name;
-const seoTitle = isHome ? pageSeo.home.title : `${title} · ${site.name}`;
+const ui = content(lang).ui;
+const canonical = new URL(Astro.url.pathname, siteOrigin).href;
+const ogImage = new URL("/og.png", siteOrigin).href;
+const robots = noindex ? "noindex, follow" : "index, follow, max-image-preview:large";
+const serialize = (data: unknown) => JSON.stringify(data).replace(/</g, "\\u003c");
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={htmlLang[lang]}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -41,21 +57,41 @@ const seoTitle = isHome ? pageSeo.home.title : `${title} · ${site.name}`;
     />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/favicon.svg" />
-    <SeoHead
-      title={seoTitle}
-      description={description}
-      pathname={Astro.url.pathname}
-      ogType={ogType}
-      noindex={noindex}
-      jsonLd={jsonLd}
-    />
+
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={robots} />
+    {!noindex && <link rel="canonical" href={canonical} />}
+    {!noindex && alternates.map((item) => <link rel="alternate" hreflang={item.hreflang} href={item.href} />)}
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:locale" content={ogLocale[lang]} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={`${site.name}: ${ui.tagline}`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+
+    <meta name="application-name" content={site.name} />
+    <meta name="apple-mobile-web-app-title" content={site.name} />
+    <meta name="apple-itunes-app" content="app-id=6831075122" />
+
+    {jsonLd.map((item) => <script type="application/ld+json" set:html={serialize(item)} />)}
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <SiteHeader />
+    <a class="skip-link" href="#main">{ui.skip}</a>
+    <SiteHeader lang={lang} langPaths={langPaths} />
     <main id="main" class:list={["page-main", "container", narrow && "container--narrow", narrow && "page-main--narrow"]}>
       <slot />
     </main>
-    <SiteFooter />
+    <SiteFooter lang={lang} />
   </body>
 </html>

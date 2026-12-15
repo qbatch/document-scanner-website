@@ -1,0 +1,14 @@
+---
+import Directory from "../../../components/Directory.astro";
+import { defaultLang, guidesSegment, langs } from "../../../data/i18n";
+
+export function getStaticPaths() {
+  return langs
+    .filter((lang) => lang !== defaultLang)
+    .map((lang) => ({ params: { lang, dir: guidesSegment[lang] }, props: { lang } }));
+}
+
+const { lang } = Astro.props;
+---
+
+<Directory lang={lang} />

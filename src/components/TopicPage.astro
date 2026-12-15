@@ -1,0 +1,134 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import StoreButton from "./StoreButton.astro";
+import { appUiLangs, langs, type Lang } from "../data/i18n";
+import {
+  alternates,
+  appVersion,
+  content,
+  directoryPath,
+  factsChecked,
+  landingPath,
+  rich,
+  topic,
+  topicMeta,
+  topicPath,
+  type TopicId,
+} from "../data/topics";
+import { appSchema, breadcrumbSchema, faqSchema } from "../lib/schema";
+import { site, siteOrigin } from "../site.config";
+
+interface Props {
+  id: TopicId;
+  lang: Lang;
+}
+
+const { id, lang } = Astro.props;
+const ui = content(lang).ui;
+const text = topic(id, lang);
+const meta = topicMeta.find((item) => item.id === id)!;
+const pathFor = (code: Lang) => topicPath(id, code);
+const langPaths = Object.fromEntries(langs.map((code) => [code, pathFor(code)]));
+const checked = new Intl.DateTimeFormat(lang === "pt" ? "pt-BR" : lang, { dateStyle: "long", timeZone: "UTC" }).format(
+  new Date(`${factsChecked}T00:00:00Z`),
+);
+const crumbs = [
+  { name: site.name, path: landingPath(lang) },
+  { name: ui.navGuidesLong, path: directoryPath(lang) },
+  { name: text.name, path: pathFor(lang) },
+];
+---
+
+<BaseLayout
+  title={text.title}
+  description={text.description}
+  lang={lang}
+  narrow
+  alternates={alternates(pathFor, siteOrigin)}
+  langPaths={langPaths}
+  jsonLd={[breadcrumbSchema(crumbs), faqSchema(text.faq, lang), appSchema(lang)]}
+>
+  <nav class="crumbs" aria-label={ui.breadcrumb}>
+    <ol>
+      <li><a href={landingPath(lang)}>{site.name}</a></li>
+      <li><a href={directoryPath(lang)}>{ui.navGuidesLong}</a></li>
+      <li aria-current="page">{text.name}</li>
+    </ol>
+  </nav>
+
+  <article class="guide">
+    <header class="doc-header">
+      <h1>{text.h1}</h1>
+      <p class="guide__intro">{text.intro}</p>
+    </header>
+
+    <section aria-labelledby="facts-heading">
+      <h2 id="facts-heading">{ui.factsHeading}</h2>
+      <div class="table-panel">
+        <table class="facts">
+          <tbody>
+            {
+              text.facts.map(([label, value]) => (
+                <tr>
+                  <th scope="row">{label}</th>
+                  <td set:html={rich(value)} />
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+      <p class="guide__checked">
+        {ui.checkedPrefix} {site.name} {appVersion}, {checked}.
+        {!appUiLangs.includes(lang) && <span> {ui.uiLanguageNote}</span>}
+      </p>
+    </section>
+
+    <section aria-labelledby="steps-heading">
+      <h2 id="steps-heading">{ui.stepsHeading}</h2>
+      <ol class="steps">
+        {text.steps.map((step) => <li set:html={rich(step)} />)}
+      </ol>
+      <StoreButton lang={lang} />
+    </section>
+
+    {
+      text.limits.length > 0 && (
+        <section aria-labelledby="limits-heading">
+          <h2 id="limits-heading">{ui.limitsHeading}</h2>
+          <ul class="guide__limits">
+            {text.limits.map((item) => <li set:html={rich(item)} />)}
+          </ul>
+        </section>
+      )
+    }
+
+    <section aria-labelledby="faq-heading">
+      <h2 id="faq-heading">{ui.faqHeading}</h2>
+      <div class="faq">
+        {
+          text.faq.map((item) => (
+            <div class="faq__item">
+              <h3>{item.q}</h3>
+              <p set:html={rich(item.a)} />
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <section aria-labelledby="related-heading">
+      <h2 id="related-heading">{ui.relatedHeading}</h2>
+      <ul class="related">
+        {
+          meta.related.map((other) => (
+            <li>
+              <a href={topicPath(other as TopicId, lang)}>{topic(other as TopicId, lang).name}</a>
+            </li>
+          ))
+        }
+        <li><a href={directoryPath(lang)}>{ui.allGuides}</a></li>
+      </ul>
+    </section>
+  </article>
+</BaseLayout>

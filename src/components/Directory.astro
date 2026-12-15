@@ -1,0 +1,75 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import StoreButton from "./StoreButton.astro";
+import { langs, type Lang } from "../data/i18n";
+import { alternates, content, directoryPath, landingPath, topic, topicMeta, topicPath } from "../data/topics";
+import { breadcrumbSchema } from "../lib/schema";
+import { site, siteOrigin } from "../site.config";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const all = content(lang);
+const ui = all.ui;
+const langPaths = Object.fromEntries(langs.map((code) => [code, directoryPath(code)]));
+const groups = [
+  { title: ui.groupTasks, items: topicMeta.filter((item) => item.kind === "task") },
+  { title: ui.groupDocuments, items: topicMeta.filter((item) => item.kind === "document") },
+];
+const crumbs = [
+  { name: site.name, path: landingPath(lang) },
+  { name: ui.navGuidesLong, path: directoryPath(lang) },
+];
+const itemList = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  itemListElement: topicMeta.map((item, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: topic(item.id, lang).name,
+    url: new URL(topicPath(item.id, lang), siteOrigin).href,
+  })),
+};
+---
+
+<BaseLayout
+  title={all.directory.title}
+  description={all.directory.description}
+  lang={lang}
+  alternates={alternates(directoryPath, siteOrigin)}
+  langPaths={langPaths}
+  jsonLd={[breadcrumbSchema(crumbs), itemList]}
+>
+  <nav class="crumbs" aria-label={ui.breadcrumb}>
+    <ol>
+      <li><a href={landingPath(lang)}>{site.name}</a></li>
+      <li aria-current="page">{ui.navGuidesLong}</li>
+    </ol>
+  </nav>
+  <header class="doc-header">
+    <h1>{all.directory.h1}</h1>
+    <p class="guide__intro">{all.directory.intro}</p>
+  </header>
+  {
+    groups.map((group) => (
+      <section class="section">
+        <div class="section__header">
+          <h2>{group.title}</h2>
+        </div>
+        <ul class="guide-list">
+          {group.items.map((item) => (
+            <li>
+              <a href={topicPath(item.id, lang)}>
+                <span class="guide-list__name">{topic(item.id, lang).name}</span>
+                <span class="guide-list__summary">{topic(item.id, lang).summary}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+  <StoreButton lang={lang} />
+</BaseLayout>
