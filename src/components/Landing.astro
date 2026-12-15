@@ -1,0 +1,116 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import StoreButton from "./StoreButton.astro";
+import FeatureIcon from "./FeatureIcon.astro";
+import { appUiLangs, langs, type Lang } from "../data/i18n";
+import { alternates, content, directoryPath, landingPath, rich, topic, topicMeta, topicPath } from "../data/topics";
+import { appSchema, faqSchema, websiteSchema } from "../lib/schema";
+import { site, siteOrigin } from "../site.config";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const all = content(lang);
+const { ui, home } = all;
+const langPaths = Object.fromEntries(langs.map((code) => [code, landingPath(code)]));
+---
+
+<BaseLayout
+  title={home.title}
+  description={home.description}
+  lang={lang}
+  alternates={alternates(landingPath, siteOrigin)}
+  langPaths={langPaths}
+  jsonLd={[websiteSchema(lang), appSchema(lang), faqSchema(home.faq, lang)]}
+>
+  <section class="hero hero--single" aria-labelledby="hero-heading">
+    <div class="hero__copy">
+      <p class="hero__eyebrow">
+        <span class="hero__eyebrow-dot" aria-hidden="true"></span>
+        {ui.platforms}
+      </p>
+      <h1 id="hero-heading">{home.h1}</h1>
+      <p class="hero__lead">{home.tagline}</p>
+      <p class="hero__lead hero__lead--emphasis">{home.lead}</p>
+      <StoreButton lang={lang} />
+      {!appUiLangs.includes(lang) && <p class="hero__meta">{ui.uiLanguageNote}</p>}
+    </div>
+  </section>
+
+  <div class="highlights" role="list">
+    {
+      home.highlights.map((item) => (
+        <div class="highlight" role="listitem">
+          <p class="highlight__title">{item.title}</p>
+          <p class="highlight__text">{item.text}</p>
+        </div>
+      ))
+    }
+  </div>
+
+  <section class="section" aria-labelledby="features-heading">
+    <div class="section__header">
+      <h2 id="features-heading">{ui.featuresHeading}</h2>
+    </div>
+    <div class="grid grid--features">
+      {
+        home.features.map((feature) => (
+          <article class="card">
+            <FeatureIcon name={feature.icon as any} />
+            <h3>{feature.title}</h3>
+            <p>{feature.body}</p>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section section--muted" aria-labelledby="how-heading">
+    <div class="section__inner">
+      <div class="section__header">
+        <h2 id="how-heading">{ui.howHeading}</h2>
+      </div>
+      <ol class="steps">
+        {home.steps.map((step) => <li set:html={rich(step)} />)}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="guides-heading">
+    <div class="section__header">
+      <h2 id="guides-heading">{ui.navGuidesLong}</h2>
+      <p class="section__intro">{all.directory.intro}</p>
+    </div>
+    <ul class="guide-list">
+      {
+        topicMeta.map((item) => (
+          <li>
+            <a href={topicPath(item.id, lang)}>
+              <span class="guide-list__name">{topic(item.id, lang).name}</span>
+              <span class="guide-list__summary">{topic(item.id, lang).summary}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="section-note"><a href={directoryPath(lang)}>{ui.allGuides} →</a></p>
+  </section>
+
+  <section class="section" aria-labelledby="faq-heading">
+    <div class="section__header">
+      <h2 id="faq-heading">{ui.faqHeading}</h2>
+    </div>
+    <div class="faq">
+      {
+        home.faq.map((item) => (
+          <div class="faq__item">
+            <h3>{item.q}</h3>
+            <p set:html={rich(item.a)} />
+          </div>
+        ))
+      }
+    </div>
+  </section>
+</BaseLayout>

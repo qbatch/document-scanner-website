@@ -1,0 +1,22 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { langNames, langs } from "../data/i18n";
+import { content, directoryPath, landingPath } from "../data/topics";
+
+const ui = content("en").ui;
+---
+
+<BaseLayout title="Page not found · PaperTidy" description="This page does not exist." narrow noindex>
+  <header class="doc-header">
+    <h1>Page not found</h1>
+    <p class="guide__intro">The page you asked for does not exist or has moved.</p>
+  </header>
+  <ul class="related">
+    <li><a href={landingPath("en")}>{ui.navHome}</a></li>
+    <li><a href={directoryPath("en")}>{ui.navGuidesLong}</a></li>
+    <li><a href="/support/">{ui.navSupport}</a></li>
+  </ul>
+  <ul class="related">
+    {langs.filter((lang) => lang !== "en").map((lang) => <li><a href={landingPath(lang)}>{langNames[lang]}</a></li>)}
+  </ul>
+</BaseLayout>

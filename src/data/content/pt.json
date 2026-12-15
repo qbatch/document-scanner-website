@@ -1,0 +1,906 @@
+{
+  "ui": {
+    "tagline": "Scanner de documentos para iPhone e iPad",
+    "skip": "Pular para o conteúdo",
+    "navHome": "Início",
+    "navGuides": "Guias",
+    "navGuidesLong": "Guias de escaneamento",
+    "navSupport": "Suporte",
+    "navPrivacy": "Privacidade",
+    "navLabel": "Principal",
+    "language": "Idioma",
+    "brandTag": "Scanner de documentos",
+    "platforms": "iPhone e iPad · iOS 17 ou posterior",
+    "footerSite": "Site",
+    "footerDownload": "Baixar",
+    "footerContact": "Para ajuda ou solicitações sobre privacidade, use o e-mail de suporte na página do app na App Store.",
+    "trademark": "Apple, iPhone, iPad e App Store são marcas comerciais da Apple Inc.",
+    "download": "Baixar na App Store",
+    "downloadNote": "Grátis. Sem assinatura e sem conta.",
+    "breadcrumb": "Trilha de navegação",
+    "factsHeading": "Informações principais",
+    "stepsHeading": "Como fazer no PaperTidy",
+    "limitsHeading": "O que o PaperTidy não faz aqui",
+    "faqHeading": "Perguntas e respostas",
+    "relatedHeading": "Guias relacionados",
+    "allGuides": "Todos os guias",
+    "checkedPrefix": "Verificado com base em",
+    "uiLanguageNote": "A interface do app está disponível em inglês e espanhol.",
+    "featuresHeading": "O que ele faz",
+    "howHeading": "Como funciona",
+    "groupTasks": "Tarefas com PDF",
+    "groupDocuments": "Tipos de documento",
+    "llmsSummary": "O PaperTidy é um scanner de documentos gratuito para iPhone e iPad (iOS 17 ou posterior). Ele escaneia papel com a câmera ou importa fotos e PDFs e cria PDFs pesquisáveis com reconhecimento de texto no próprio aparelho. Ele pode tarjar, assinar, proteger com senha, comprimir, juntar, dividir e reordenar PDFs, sugerir uma categoria e os campos principais para 11 tipos de documento, exportar campos em CSV e criar lembretes locais de vencimento. Não há assinatura paga, compras dentro do app, publicidade, marca d'água nem conta. Os documentos ficam no aparelho, a menos que o usuário os compartilhe; as estatísticas anônimas ficam desativadas, a menos que o usuário as ative. A interface está em inglês e espanhol."
+  },
+  "home": {
+    "title": "PaperTidy: scanner de documentos grátis para iPhone e iPad",
+    "description": "Escaneie papel para PDF pesquisável no iPhone e no iPad e depois tarje, assine, proteja e comprima no aparelho. Sem assinatura, marca d'água ou conta.",
+    "h1": "PaperTidy",
+    "tagline": "Scanner de documentos para iPhone e iPad",
+    "lead": "Escaneie papel para PDF pesquisável e depois tarje, assine, proteja com senha e comprima o arquivo no seu aparelho. Sem assinatura, sem marca d'água e sem conta.",
+    "highlights": [
+      { "title": "Todos os recursos são gratuitos", "text": "Sem assinatura, sem compras dentro do app e sem publicidade." },
+      { "title": "No seu aparelho", "text": "O escaneamento, o reconhecimento de texto e as ferramentas de PDF funcionam no iPhone ou iPad, sem upload." },
+      { "title": "Sem marca d'água", "text": "Os PDFs que você cria não levam nenhum selo do PaperTidy." }
+    ],
+    "features": [
+      { "icon": "scan", "title": "Escaneie ou importe", "body": "Capture até 24 páginas por escaneamento com a câmera de documentos da Apple ou importe fotos e arquivos PDF." },
+      { "icon": "pdf", "title": "PDF pesquisável", "body": "Cada PDF recebe uma camada de texto invisível, gerada pelo reconhecimento no aparelho, para você pesquisar e copiar o texto impresso." },
+      { "icon": "privacy", "title": "Tarje e proteja", "body": "Cubra dados privados com tarjas pretas e adicione uma senha à cópia que você compartilha." },
+      { "icon": "edit", "title": "Edite páginas", "body": "Recorte, endireite, gire, aplique filtros, destaque, adicione texto e insira uma assinatura desenhada." },
+      { "icon": "share", "title": "Ferramentas de PDF", "body": "Junte, divida, extraia e reordene páginas e comprima um PDF para enviar por e-mail." },
+      { "icon": "offline", "title": "Organize", "body": "Categorias e campos sugeridos para 11 tipos de documento, pesquisa em todos os seus documentos escaneados e lembretes locais de vencimento." }
+    ],
+    "steps": [
+      "Abra o PaperTidy. Não é preciso criar conta.",
+      "Toque em **Scan** para usar a câmera ou importe fotos e arquivos PDF.",
+      "Recorte, gire ou melhore as páginas e, se precisar, tarje ou assine.",
+      "Crie o PDF. Ele é salvo no seu aparelho com texto pesquisável.",
+      "Compartilhe o PDF ou salve-o no app Arquivos, com senha se quiser."
+    ],
+    "faq": [
+      { "q": "O PaperTidy é gratuito?", "a": "Sim. Todos os recursos são gratuitos. O app não tem assinatura, compras dentro do app, publicidade nem marca d'água nos PDFs que cria." },
+      { "q": "O PaperTidy envia meus documentos para algum servidor?", "a": "Não. O escaneamento, o reconhecimento de texto e a criação de PDFs funcionam no seu aparelho, e os documentos só saem do app quando você mesmo os compartilha ou salva. As estatísticas anônimas de uso ficam desativadas, a menos que você as ative nos ajustes do app, e nunca incluem o conteúdo dos documentos." },
+      { "q": "Preciso de uma conta?", "a": "Não. O PaperTidy não tem cadastro nem login." },
+      { "q": "Em quais aparelhos ele funciona?", "a": "iPhone e iPad com iOS 17 ou posterior. A interface está disponível em inglês e espanhol." }
+    ]
+  },
+  "directory": {
+    "title": "Guias para escanear: tarefas com PDF e documentos | PaperTidy",
+    "description": "Guias passo a passo do PaperTidy para iPhone e iPad: escanear para PDF, tarjar, proteger, comprimir, juntar e dividir, e guias para 11 tipos de documento.",
+    "h1": "Guias de escaneamento",
+    "intro": "Cada guia traz primeiro as informações principais, depois os passos no app e, por fim, respostas a perguntas comuns. Eles descrevem o que o PaperTidy 1.1 faz, incluindo o que ele não faz."
+  },
+  "topics": {
+    "scan-to-pdf": {
+      "slug": "escanear-para-pdf",
+      "name": "Escanear para PDF",
+      "summary": "Transforme papel em um PDF de várias páginas com a câmera.",
+      "title": "Escanear para PDF no iPhone e no iPad, grátis | PaperTidy",
+      "description": "Escaneie documentos em papel para um PDF pesquisável de várias páginas no iPhone ou iPad. Grátis, sem marca d'água, sem conta e funciona offline.",
+      "h1": "Escaneie documentos para PDF no iPhone e no iPad",
+      "intro": "O PaperTidy usa a câmera de documentos da Apple para capturar as páginas e as salva como um único PDF no seu aparelho. O PDF não tem marca d'água e inclui uma camada de texto pesquisável.",
+      "facts": [
+        ["Preço", "Grátis, sem assinatura nem compras dentro do app"],
+        ["Páginas por escaneamento", "Até 24. Depois você pode adicionar mais páginas ao documento."],
+        ["Câmera", "Câmera de documentos da Apple, que encontra as bordas da página"],
+        ["Resultado", "PDF com camada de texto pesquisável e sem marca d'água"],
+        ["Tamanho da página", "Segue o formato de cada página escaneada. Não há ajuste de A4 ou Carta."],
+        ["Internet", "Não é necessária"],
+        ["Requisitos", "iPhone ou iPad com iOS 17 ou posterior"]
+      ],
+      "steps": [
+        "Abra o PaperTidy e toque em **Scan**.",
+        "Segure o aparelho sobre a página. A câmera de documentos da Apple faz a captura; continue com a página seguinte, até 24 em um escaneamento.",
+        "Salve o escaneamento. O documento abre no visualizador.",
+        "Toque em **Edit** para recortar, girar ou melhorar uma página, se precisar.",
+        "Toque em **Save PDF to Files** para exportar o PDF ou em **Save to On-Device Vault** para manter o PDF dentro do app."
+      ],
+      "limits": [
+        "Não oferece escolha de tamanho de página, como A4 ou Carta.",
+        "Não exporta arquivos JPEG nem Word. O resultado é um PDF.",
+        "Não sincroniza documentos com um serviço de nuvem. Use o menu de compartilhamento ou o app Arquivos para enviar um PDF para outro lugar."
+      ],
+      "faq": [
+        { "q": "Quantas páginas posso escanear em um único PDF?", "a": "Até 24 páginas em um escaneamento. Para ir além, abra o documento, toque em **Add** e capture ou importe mais páginas." },
+        { "q": "O PDF tem marca d'água?", "a": "Não. O PaperTidy não adiciona marca d'água nem selo aos PDFs que cria." },
+        { "q": "Posso escanear sem conexão com a internet?", "a": "Sim. O escaneamento, a edição e a criação do PDF funcionam no aparelho." },
+        { "q": "Onde o PDF fica salvo?", "a": "Dentro do app, no seu aparelho. Você também pode salvar uma cópia no app Arquivos ou enviá-la pelo menu de compartilhamento." }
+      ]
+    },
+    "searchable-pdf": {
+      "slug": "pdf-pesquisavel-ocr",
+      "name": "PDF pesquisável (OCR)",
+      "summary": "Torne seus documentos escaneados pesquisáveis e copie o texto, no próprio aparelho.",
+      "title": "PDF pesquisável e scanner com OCR para iPhone | PaperTidy",
+      "description": "O PaperTidy adiciona uma camada de texto pesquisável a cada PDF que cria, com reconhecimento no aparelho. Copie o texto das páginas, offline e grátis.",
+      "h1": "Crie PDFs pesquisáveis com OCR no aparelho",
+      "intro": "Todo PDF criado pelo PaperTidy inclui uma camada de texto invisível, para que o texto impresso possa ser pesquisado e selecionado em qualquer leitor de PDF. O reconhecimento funciona no seu aparelho com o framework Vision da Apple.",
+      "facts": [
+        ["Mecanismo de texto", "Reconhecimento de texto do Apple Vision, no aparelho"],
+        ["PDF pesquisável", "Incluído em todo PDF que o app cria, sem nenhum ajuste para ativar"],
+        ["Funciona com", "Texto impresso em alfabeto latino"],
+        ["Texto manuscrito", "Não é compatível"],
+        ["Copiar texto no app", "Sim, na tela de texto reconhecido (Recognized text)"],
+        ["Internet", "Não é necessária"],
+        ["PDFs importados", "O texto que já existe em um PDF importado é reaproveitado para a pesquisa no app"]
+      ],
+      "steps": [
+        "Escaneie ou importe suas páginas.",
+        "Crie o PDF com **Save PDF to Files** ou **Save to On-Device Vault**. A camada de texto é adicionada automaticamente.",
+        "Para ler ou copiar o texto dentro do app, abra **Settings** e ative **Auto-recognize after scan or import**.",
+        "Abra o documento e toque em **Recognized text**.",
+        "Toque em **Copy text** para copiar o texto da página para a área de transferência."
+      ],
+      "limits": [
+        "Não reconhece texto manuscrito.",
+        "Não tem seletor de idioma. O reconhecimento foi feito para texto impresso em alfabeto latino.",
+        "Um PDF criado com **Compress PDF** não tem camada de texto. Guarde o PDF sem compressão se precisar pesquisar nele.",
+        "O texto reconhecido é uma sugestão e pode conter erros. Confira antes de confiar nele."
+      ],
+      "faq": [
+        { "q": "Preciso ativar o OCR para ter um PDF pesquisável?", "a": "Não. Todo PDF que o app cria recebe a camada de texto. O ajuste **Auto-recognize after scan or import** controla outra coisa: ler, copiar e pesquisar texto dentro do app." },
+        { "q": "Meu documento é enviado a um servidor para o OCR?", "a": "Não. O reconhecimento de texto funciona no aparelho e offline." },
+        { "q": "O PaperTidy lê texto manuscrito?", "a": "Não. Ele foi feito para texto impresso e não promete reconhecimento de escrita à mão." },
+        { "q": "Por que não consigo pesquisar no meu PDF comprimido?", "a": "A cópia comprimida é montada a partir de imagens menores das páginas, sem camada de texto. O documento original no app continua intacto, então você pode criar de novo um PDF completo e pesquisável a partir dele." }
+      ]
+    },
+    "redact-pdf": {
+      "slug": "tarjar-pdf",
+      "name": "Tarjar um PDF",
+      "summary": "Cubra dados privados com tarjas pretas antes de compartilhar um documento escaneado.",
+      "title": "Tarjar PDF no iPhone: ocultar texto, grátis | PaperTidy",
+      "description": "Cubra números de conta, endereços e outros dados privados de um documento escaneado com o PaperTidy. O PDF exportado não tem texto legível sob a tarja.",
+      "h1": "Tarje um PDF e oculte dados privados",
+      "intro": "O PaperTidy permite desenhar tarjas pretas sobre partes de uma página. Quando você cria o PDF, as tarjas são gravadas na imagem da página e o texto pesquisável sob elas é removido.",
+      "facts": [
+        ["Ferramenta", "Tarjar (Redact), dentro de Anotar (Annotate)"],
+        ["No PDF exportado", "Os pixels ficam pretos e o texto pesquisável sob a tarja é removido"],
+        ["Sugestões automáticas", "Detectar texto sensível (Detect sensitive text) propõe tarjas para e-mails, números de telefone, números de cartão e de conta e padrões semelhantes"],
+        ["Página original", "Mantida sem tarjas dentro do app, porque as edições não são destrutivas"],
+        ["Internet", "Não é necessária"],
+        ["Preço", "Grátis"]
+      ],
+      "steps": [
+        "Abra o documento e toque em **Annotate**.",
+        "Escolha **Redact** e arraste uma tarja sobre cada dado que você quer ocultar.",
+        "Ou toque em **Detect sensitive text** para receber tarjas sugeridas e confira cada uma.",
+        "Toque em **Done**.",
+        "Crie o PDF com **Save PDF to Files** e compartilhe esse arquivo, não uma captura de tela do app."
+      ],
+      "limits": [
+        "Não é uma ocultação com certificação jurídica. Confira você mesmo o PDF exportado antes de enviá-lo.",
+        "A página original continua sem tarjas dentro do app, e o texto reconhecido no app não é removido. A tarja vale para o PDF que você cria.",
+        "A detecção de texto sensível (Detect sensitive text) procura padrões comuns, em sua maioria em formatos dos EUA, e pode deixar dados passarem. Sempre revise a página."
+      ],
+      "faq": [
+        { "q": "Alguém consegue remover a tarja preta do PDF?", "a": "Não. A tarja é desenhada na própria imagem da página, então não há nada por baixo para revelar, e o texto pesquisável sob ela é removido do PDF." },
+        { "q": "O que a função Detect sensitive text encontra?", "a": "Endereços de e-mail, números de telefone, números de cartão, sequências longas de dígitos, como números de conta, números no estilo do Social Security dos EUA, datas de nascimento, números de passaporte e endereços no formato dos EUA. Ela sugere tarjas; você decide quais manter." },
+        { "q": "Tarjar altera meu documento escaneado original?", "a": "Não. A página original continua no app, para que você possa desfazer a tarja. Só o PDF que você cria fica com as tarjas." },
+        { "q": "A ocultação é feita offline?", "a": "Sim. Ela funciona no aparelho." }
+      ]
+    },
+    "password-protect-pdf": {
+      "slug": "proteger-pdf-com-senha",
+      "name": "Proteger um PDF com senha",
+      "summary": "Adicione uma senha à cópia do PDF que você compartilha.",
+      "title": "Proteger PDF com senha no iPhone, grátis | PaperTidy",
+      "description": "Adicione uma senha a um PDF escaneado antes de compartilhá-lo pelo iPhone ou iPad. O PaperTidy protege a cópia compartilhada no aparelho, sem upload.",
+      "h1": "Proteja um PDF com senha antes de compartilhar",
+      "intro": "Depois que o PaperTidy cria um PDF, você pode definir uma senha para a cópia que compartilha ou salva no app Arquivos. Quem abrir essa cópia precisa digitar a senha.",
+      "facts": [
+        ["Ajuste", "Proteger com senha ao compartilhar (Password-protect when sharing), na tela Salvar PDF (Save PDF)"],
+        ["O que é protegido", "A cópia que você compartilha ou salva no app Arquivos"],
+        ["Cópia dentro do app", "Continua sem senha"],
+        ["Método", "Proteção por senha padrão de PDF, do PDFKit da Apple"],
+        ["Internet", "Não é necessária"],
+        ["Preço", "Grátis"]
+      ],
+      "steps": [
+        "Abra o documento e crie o PDF.",
+        "Na tela **Save PDF**, ative **Password-protect when sharing**.",
+        "Digite a senha em **Password** e de novo em **Confirm password**.",
+        "Toque em **Share…** ou **Save to Files…**. A cópia exportada pede a senha ao ser aberta."
+      ],
+      "limits": [
+        "Não bloqueia o app nem a cópia guardada dentro dele. Não há bloqueio por Face ID.",
+        "Não recupera uma senha esquecida. Guarde a senha em um lugar seguro.",
+        "Não faz nenhuma afirmação sobre um nível específico de criptografia."
+      ],
+      "faq": [
+        { "q": "O PDF dentro do app também fica protegido?", "a": "Não. Só a cópia que você compartilha ou salva no app Arquivos é protegida. O documento no app continua como está." },
+        { "q": "Consigo abrir o PDF protegido em um computador?", "a": "Sim. É um PDF padrão protegido por senha, então os leitores de PDF comuns pedem a senha e abrem o arquivo." },
+        { "q": "Minha senha é enviada para algum lugar?", "a": "Não. O PDF é protegido no aparelho." },
+        { "q": "Posso usar senha e tarjas no mesmo PDF?", "a": "Sim. Primeiro tarje em **Annotate**, crie o PDF e depois ative a senha antes de compartilhar." }
+      ]
+    },
+    "compress-pdf": {
+      "slug": "comprimir-pdf",
+      "name": "Comprimir um PDF",
+      "summary": "Crie uma cópia menor para e-mail ou formulários de envio.",
+      "title": "Comprimir PDF no iPhone para e-mail, grátis | PaperTidy",
+      "description": "Reduza um PDF escaneado no iPhone ou iPad com três predefinições ou com seus ajustes de qualidade e tamanho. O original fica intacto. Grátis e offline.",
+      "h1": "Comprima um PDF no iPhone e no iPad",
+      "intro": "O PaperTidy cria uma cópia menor de um documento reduzindo a resolução e a qualidade JPEG das páginas. O documento original não é alterado.",
+      "facts": [
+        ["Predefinições", "Alta qualidade, para impressão e uso jurídico; Equilibrado, para e-mail e web; Arquivo pequeno, para transferência rápida (no app: High Quality (Print & Legal), Balanced (Email & Web), Small File (Fast Transfer))"],
+        ["Alta qualidade (High Quality)", "Lado maior de 2400 px, qualidade JPEG de 88%"],
+        ["Equilibrado (Balanced), o padrão", "Lado maior de 1600 px, qualidade JPEG de 72%"],
+        ["Arquivo pequeno (Small File)", "Lado maior de 1200 px, qualidade JPEG de 55%, em tons de cinza"],
+        ["Controles manuais", "Qualidade JPEG de 40 a 95%, lado maior de 800 a 3200 px, tons de cinza ativados ou desativados"],
+        ["Tamanho de arquivo desejado", "Não disponível. O app mostra uma estimativa antes de comprimir."],
+        ["Original", "Mantido intacto"]
+      ],
+      "steps": [
+        "Abra o documento e toque em **Compress PDF**.",
+        "Escolha uma predefinição ou ajuste **JPEG Quality**, **Max edge (px)** e **Grayscale**.",
+        "Confira o tamanho estimado e toque no botão de comprimir.",
+        "Toque em **Share Compressed PDF…** ou **Save Compressed PDF to Files…**."
+      ],
+      "limits": [
+        "Não consegue comprimir para um tamanho exato, como 1 MB. Mude os ajustes e confira a estimativa.",
+        "O PDF comprimido não tem camada de texto pesquisável.",
+        "Ele comprime documentos da sua biblioteca do PaperTidy. Importe o PDF primeiro se ele vier de outro lugar; arquivos com mais de 40 MB não podem ser importados."
+      ],
+      "faq": [
+        { "q": "Qual predefinição devo usar para e-mail?", "a": "**Balanced (Email & Web)** é a predefinição padrão e serve para a maioria dos anexos. Use **Small File (Fast Transfer)** quando um formulário tiver um limite rígido de tamanho e a cor não importar." },
+        { "q": "A compressão apaga meu original?", "a": "Não. A compressão cria uma cópia menor separada e deixa o documento original como estava." },
+        { "q": "Posso comprimir um PDF que não escaneei com o PaperTidy?", "a": "Sim. Importe o PDF primeiro e depois comprima. Os PDFs importados têm limite de 40 MB por arquivo e 100 páginas por importação." },
+        { "q": "O texto do PDF comprimido continua pesquisável?", "a": "Não. A cópia comprimida contém apenas imagens das páginas." }
+      ]
+    },
+    "merge-pdf": {
+      "slug": "juntar-pdf",
+      "name": "Juntar PDFs",
+      "summary": "Combine dois ou mais documentos em um único PDF.",
+      "title": "Juntar PDF no iPhone e no iPad, grátis | PaperTidy",
+      "description": "Junte dois ou mais documentos escaneados ou PDFs importados em um novo PDF no iPhone ou iPad com o PaperTidy. Os originais continuam. Grátis e offline.",
+      "h1": "Junte PDFs em um único arquivo",
+      "intro": "As ferramentas de PDF (PDF Tools) do PaperTidy podem combinar dois ou mais documentos da sua biblioteca em um novo documento. Os documentos de origem são mantidos.",
+      "facts": [
+        ["Ferramenta", "Ferramentas de PDF (PDF Tools), Juntar (Merge)"],
+        ["Requisito", "Pelo menos 2 documentos"],
+        ["Resultado", "Um novo documento. Os originais continuam."],
+        ["Origens", "Documentos escaneados, fotos importadas e PDFs importados"],
+        ["Internet", "Não é necessária"],
+        ["Preço", "Grátis"]
+      ],
+      "steps": [
+        "Importe os PDFs ou fotos que ainda não estão no PaperTidy.",
+        "Abra um dos documentos e toque em **PDF Tools**.",
+        "Escolha **Merge** e selecione os documentos que quer combinar.",
+        "Toque em **Merge into new PDF**.",
+        "Abra o novo documento e salve ou compartilhe o PDF."
+      ],
+      "limits": [
+        "Os PDFs importados são convertidos em imagens de página, então o texto vetorial e os campos de formulário do arquivo original não são mantidos.",
+        "Cada importação tem limite de 100 páginas e 40 MB por arquivo."
+      ],
+      "faq": [
+        { "q": "Juntar remove os documentos originais?", "a": "Não. A função cria um novo documento e mantém os que você combinou." },
+        { "q": "Posso juntar um documento escaneado com um PDF que recebi por e-mail?", "a": "Sim. Salve o PDF no app Arquivos, importe-o para o PaperTidy e junte-o ao seu documento escaneado." },
+        { "q": "Posso mudar a ordem das páginas depois de juntar?", "a": "Sim. Use **Reorder** em **PDF Tools** e depois toque em **Save page order**." }
+      ]
+    },
+    "split-pdf": {
+      "slug": "dividir-pdf",
+      "name": "Dividir um PDF ou extrair páginas",
+      "summary": "Corte um documento em partes ou copie as páginas selecionadas.",
+      "title": "Dividir PDF ou extrair páginas no iPhone | PaperTidy",
+      "description": "Divida um documento longo em PDFs separados ou copie páginas selecionadas para um novo arquivo no iPhone e no iPad. Grátis, offline, originais mantidos.",
+      "h1": "Divida um PDF ou extraia páginas",
+      "intro": "As ferramentas de PDF (PDF Tools) do PaperTidy podem cortar um documento em partes nos pontos que você escolher ou copiar as páginas selecionadas para um novo documento. O documento original continua como está.",
+      "facts": [
+        ["Dividir (Split)", "Corta um documento em novas partes. Exige pelo menos 2 páginas e um ponto de corte."],
+        ["Extrair (Extract)", "Copia as páginas que você seleciona para um novo documento. Exige pelo menos 1 página."],
+        ["Reordenar (Reorder)", "Muda a ordem das páginas do próprio documento"],
+        ["Originais", "Mantidos depois de dividir e extrair"],
+        ["Internet", "Não é necessária"],
+        ["Preço", "Grátis"]
+      ],
+      "steps": [
+        "Abra o documento e toque em **PDF Tools**.",
+        "Para cortá-lo em partes, escolha **Split**, marque onde cada parte deve terminar e toque em **Split into new parts**.",
+        "Para retirar determinadas páginas, escolha **Extract**, selecione as páginas e toque em **Extract to new PDF**.",
+        "Abra cada novo documento e salve ou compartilhe o PDF."
+      ],
+      "limits": [
+        "Não divide por tamanho de arquivo nem por marcadores.",
+        "Girar e apagar páginas são ações do visualizador e do editor, não das ferramentas de PDF (PDF Tools)."
+      ],
+      "faq": [
+        { "q": "Qual é a diferença entre dividir (Split) e extrair (Extract)?", "a": "**Split** divide o documento inteiro em partes consecutivas. **Extract** copia apenas as páginas que você escolhe para um único documento novo." },
+        { "q": "Meu documento original é alterado?", "a": "Não. Dividir e extrair criam novos documentos e deixam o original no lugar." },
+        { "q": "Posso apagar só uma página?", "a": "Sim. Abra o documento, toque em **Edit**, selecione a página e apague. Você pode desfazer logo em seguida." }
+      ]
+    },
+    "sign-pdf": {
+      "slug": "assinar-pdf",
+      "name": "Assinar um PDF",
+      "summary": "Desenhe sua assinatura e posicione-a em uma página.",
+      "title": "Assinar PDF no iPhone: desenhe e posicione, grátis | PaperTidy",
+      "description": "Desenhe sua assinatura com o dedo, posicione-a em uma página escaneada no PaperTidy e salve o PDF assinado. Grátis, offline e sem conta.",
+      "h1": "Assine um documento escaneado",
+      "intro": "O PaperTidy permite desenhar uma assinatura na tela e colocá-la em uma página como um carimbo. A assinatura passa a fazer parte da página quando você cria o PDF.",
+      "facts": [
+        ["Ferramenta", "Assinar (Sign), dentro de Anotar (Annotate)"],
+        ["Como", "Desenhe com o dedo ou com o Apple Pencil e depois posicione e redimensione o carimbo"],
+        ["Assinatura salva", "Não é guardada entre sessões. Você a desenha a cada vez."],
+        ["Tipo de assinatura", "Uma imagem desenhada, não uma assinatura eletrônica certificada"],
+        ["Outras ferramentas", "Caneta, marca-texto e caixas de texto"],
+        ["Preço", "Grátis"]
+      ],
+      "steps": [
+        "Abra o documento e vá até a página que você precisa assinar.",
+        "Toque em **Annotate** e depois em **Sign**.",
+        "Desenhe sua assinatura e toque em **Use signature**.",
+        "Mova a assinatura para o lugar certo e toque em **Done**.",
+        "Crie o PDF e compartilhe."
+      ],
+      "limits": [
+        "Não é um serviço de assinatura eletrônica certificada ou com verificação legal. Não há verificação da identidade de quem assina nem trilha de auditoria.",
+        "Não guarda sua assinatura para reutilização.",
+        "Não preenche campos de formulário interativos de PDF. Use uma caixa de texto para escrever na página."
+      ],
+      "faq": [
+        { "q": "Uma assinatura desenhada tem validade legal?", "a": "Depende do documento e das regras do lugar onde você mora. O PaperTidy coloca na página uma imagem desenhada da sua assinatura; ele não oferece assinatura eletrônica certificada." },
+        { "q": "Posso adicionar a data ou meu nome ao lado da assinatura?", "a": "Sim. Use **Text** em **Annotate** para adicionar uma caixa de texto." },
+        { "q": "Minha assinatura é enviada para algum servidor?", "a": "Não. Ela é desenhada e posicionada no aparelho." }
+      ]
+    },
+    "photo-to-pdf": {
+      "slug": "converter-foto-em-pdf",
+      "name": "Fotos em PDF",
+      "summary": "Transforme fotos e arquivos de imagem em um único PDF.",
+      "title": "Converter fotos em PDF no iPhone, grátis | PaperTidy",
+      "description": "Transforme fotos, capturas de tela e arquivos de imagem em um único PDF no iPhone ou iPad com o PaperTidy. JPG, PNG, HEIC e outros. Grátis e offline.",
+      "h1": "Converta fotos em PDF",
+      "intro": "O PaperTidy pode montar um PDF com imagens da sua fototeca ou com arquivos de imagem do app Arquivos. Cada imagem vira uma página.",
+      "facts": [
+        ["Do app Fotos", "Até 100 imagens por importação"],
+        ["Do app Arquivos", "JPG, PNG, HEIC, WebP, GIF e PDF"],
+        ["Tamanho do arquivo", "Até 40 MB por arquivo"],
+        ["Páginas por importação", "Até 100"],
+        ["Resultado", "PDF com camada de texto pesquisável e sem marca d'água"],
+        ["Preço", "Grátis"]
+      ],
+      "steps": [
+        "Na aba Início (Home), toque em **Gallery Batch** para fotos ou em **Import PDF** para arquivos.",
+        "Selecione as imagens. Cada uma vira uma página.",
+        "Deixe **Auto enhance** ativado se quiser que as páginas sejam melhoradas.",
+        "Toque em **Make PDF**.",
+        "Reordene ou recorte as páginas com **Edit**, se precisar, e depois salve ou compartilhe o PDF."
+      ],
+      "limits": [
+        "As imagens importadas são guardadas como páginas JPEG. Transparência e animação não são mantidas.",
+        "Arquivos com mais de 40 MB são ignorados.",
+        "Não converte um PDF de volta em arquivos de imagem separados."
+      ],
+      "faq": [
+        { "q": "Posso converter fotos HEIC em PDF?", "a": "Sim. As imagens HEIC de um iPhone são importadas como qualquer outra foto e colocadas no PDF." },
+        { "q": "Quantas fotos cabem em um PDF?", "a": "Até 100 por importação. Você pode adicionar mais com **Add** no visualizador de documentos." },
+        { "q": "Posso misturar fotos e páginas escaneadas?", "a": "Sim. Abra o documento, toque em **Add** e escolha **Capture with Camera**, **Import Photos** ou **Import Files or PDF**." }
+      ]
+    },
+    "search-scans": {
+      "slug": "pesquisar-documentos-escaneados",
+      "name": "Pesquisar nos documentos escaneados",
+      "summary": "Encontre um documento pelas palavras impressas nele.",
+      "title": "Pesquisar texto em documentos escaneados no iPhone | PaperTidy",
+      "description": "Encontre um documento pelas palavras impressas nele. O PaperTidy pesquisa títulos, texto reconhecido, campos e categorias no aparelho, sem internet.",
+      "h1": "Pesquise o texto dos seus documentos escaneados",
+      "intro": "Com o reconhecimento de texto no aparelho ativado, o PaperTidy consegue encontrar um documento pelo título, pelo texto das páginas, pelos campos encontrados ou pela categoria.",
+      "facts": [
+        ["Onde pesquisa", "Título, texto reconhecido das páginas, valores dos campos e categoria"],
+        ["Requisito", "Reconhecimento automático após escanear ou importar (Auto-recognize after scan or import) ativado nos ajustes do app (Settings)"],
+        ["Correspondência", "Ignora maiúsculas, minúsculas e acentos"],
+        ["Resultados", "Mostram um trecho e abrem a página correspondente"],
+        ["Alcance", "Apenas dentro do app. Os documentos escaneados não aparecem na busca do Spotlight do iPhone."],
+        ["Internet", "Não é necessária"]
+      ],
+      "steps": [
+        "Abra **Settings** e ative **Auto-recognize after scan or import**.",
+        "Escaneie ou importe seus documentos. O texto é reconhecido em segundo plano.",
+        "Toque no campo de busca na aba Início (Home) ou na aba Arquivos (Files).",
+        "Digite uma palavra que aparece no documento, como o nome de uma loja ou o número de uma fatura.",
+        "Toque em um resultado para abrir a página em que a palavra aparece."
+      ],
+      "limits": [
+        "A pesquisa de texto não funciona enquanto **Auto-recognize after scan or import** estiver desativado. O ajuste vem desativado por padrão.",
+        "Não pesquisa texto manuscrito.",
+        "Não indexa documentos no Spotlight nem sincroniza um índice de busca com lugar nenhum."
+      ],
+      "faq": [
+        { "q": "Por que a pesquisa só encontra títulos?", "a": "O reconhecimento de texto vem desativado por padrão. Ative **Auto-recognize after scan or import** em **Settings**; o app passa então a reconhecer o texto dos seus documentos." },
+        { "q": "Meu texto é enviado a um servidor para ser indexado?", "a": "Não. O reconhecimento e a pesquisa funcionam no aparelho." },
+        { "q": "Posso filtrar por tipo de documento?", "a": "Sim. A aba Arquivos (Files) tem botões de categoria, como Recibo (Receipt) e Fatura (Invoice), que filtram a lista." }
+      ]
+    },
+    "expiry-reminders": {
+      "slug": "lembrete-vencimento-documentos",
+      "name": "Lembretes de vencimento",
+      "summary": "Receba um alerta local antes de um documento vencer.",
+      "title": "Lembrete de vencimento de documentos no iPhone | PaperTidy",
+      "description": "Escaneie um passaporte, identidade ou apólice: o PaperTidy encontra a data de validade e avisa 90, 30, 14, 7, 3 ou 1 dia antes. Tudo fica no aparelho.",
+      "h1": "Crie um lembrete de vencimento para um documento escaneado",
+      "intro": "O PaperTidy pode procurar uma data de validade na primeira página de um documento e agendar notificações locais antes dessa data. Você também pode definir a data por conta própria.",
+      "facts": [
+        ["Opções de lembrete", "90, 30, 14, 7, 3 e 1 dia antes, e no próprio dia"],
+        ["Padrão", "30, 7 e 1 dia antes, e no próprio dia"],
+        ["Horário do lembrete", "9h por padrão; você pode mudar"],
+        ["Detecção da data", "Lê a primeira página e procura expressões como “expires” ou “valid until”"],
+        ["Notificações", "Locais, no aparelho. Não há nenhum servidor envolvido."],
+        ["Texto na tela bloqueada", "Genérico, sem os dados do documento"]
+      ],
+      "steps": [
+        "Abra o documento e toque em **Expiry reminder**.",
+        "Toque em **Find expiry on page** ou escolha a data você mesmo em **Expiry**.",
+        "Escolha quando quer ser lembrado em **REMIND ME**.",
+        "Toque em **Save reminder** e permita as notificações, se o sistema pedir."
+      ],
+      "limits": [
+        "A detecção da data lê apenas a primeira página e procura expressões em inglês. Em outros documentos, digite a data você mesmo.",
+        "Os lembretes são locais, de um único aparelho. Eles não são sincronizados com seus outros aparelhos nem com um calendário.",
+        "A data detectada é uma sugestão. Compare com o documento."
+      ],
+      "faq": [
+        { "q": "Os lembretes precisam de conexão com a internet?", "a": "Não. São notificações locais agendadas no aparelho." },
+        { "q": "A notificação mostra o número do meu passaporte?", "a": "Não. O texto na tela bloqueada é genérico; diz, por exemplo, que um documento salvo precisa de atenção." },
+        { "q": "Posso criar um lembrete para o vencimento de uma conta?", "a": "Sim. Use a mesma tela e escolha a data de vencimento, ou use **Set reminder…** na tela de texto reconhecido (Recognized text) quando uma data de vencimento tiver sido encontrada." },
+        { "q": "Como removo um lembrete?", "a": "Abra **Expiry reminder** no documento e toque em **Clear reminder**." }
+      ]
+    },
+    "export-csv": {
+      "slug": "exportar-recibos-para-csv",
+      "name": "Exportar campos para CSV",
+      "summary": "Compartilhe os dados encontrados em um documento como arquivo de planilha.",
+      "title": "Exportar dados de recibos e faturas para CSV | PaperTidy",
+      "description": "Revise o estabelecimento, a data e o total que o PaperTidy encontra em um recibo ou fatura e compartilhe os campos ou os totais mensais em um arquivo CSV.",
+      "h1": "Exporte campos de documentos e totais de recibos para CSV",
+      "intro": "O PaperTidy sugere os campos principais de cada documento, como estabelecimento, data e total em um recibo. Depois de confirmá-los, você pode compartilhá-los como um arquivo CSV para usar em uma planilha.",
+      "facts": [
+        ["Por documento", "Compartilhar campos como CSV (Share fields as CSV), na tela de texto reconhecido (Recognized text)"],
+        ["Colunas do CSV de campos", "document_title, document_id, field_key, label, value, review_state, user_edited, page_sort_index"],
+        ["Totais de recibos", "Totais mensais por moeda, a partir dos valores confirmados"],
+        ["Colunas do CSV de totais", "year_month, currency, total, receipt_count"],
+        ["Incluídos por padrão", "Campos que você confirmou ou editou"],
+        ["Requisito", "Reconhecimento automático após escanear ou importar (Auto-recognize after scan or import) ativado nos ajustes do app (Settings)"]
+      ],
+      "steps": [
+        "Ative **Auto-recognize after scan or import** em **Settings** e escaneie o documento.",
+        "Abra o documento e toque em **Recognized text**.",
+        "Confira cada campo sugerido, corrija se precisar e toque em **Confirm**.",
+        "Toque em **Share fields as CSV**.",
+        "Para os totais mensais, abra a aba Arquivos (Files), filtre por Recibo (Receipt) e toque em **Share CSV** no cartão **Receipt totals**."
+      ],
+      "limits": [
+        "Não se conecta a softwares de contabilidade. Você compartilha um arquivo CSV.",
+        "Não converte moedas. Os totais ficam separados por moeda.",
+        "Não lê os itens um a um, apenas os campos de resumo.",
+        "As sugestões de campos dependem de termos em inglês e podem estar erradas. Confirme cada uma."
+      ],
+      "faq": [
+        { "q": "Quais campos o PaperTidy encontra em um recibo?", "a": "Estabelecimento, data, total, imposto e moeda. Em uma fatura, ele procura o número da fatura, o fornecedor, o valor e a data de vencimento." },
+        { "q": "As sugestões não confirmadas são exportadas?", "a": "Não por padrão. Ao compartilhar, você pode escolher **Include suggestions** para incluí-las." },
+        { "q": "Posso abrir o CSV no Excel ou no Numbers?", "a": "Sim. É um arquivo simples com valores separados por vírgulas." },
+        { "q": "E se o recibo não tiver nenhuma moeda impressa?", "a": "O app assume USD e marca o campo como pendente de revisão, para que você possa corrigir." }
+      ]
+    },
+    "offline-scanner": {
+      "slug": "scanner-de-documentos-offline",
+      "name": "Scanner offline, sem assinatura",
+      "summary": "O que fica no seu aparelho e quanto o app custa.",
+      "title": "Scanner de documentos offline, sem assinatura | PaperTidy",
+      "description": "O PaperTidy é um scanner de documentos grátis para iPhone e iPad que funciona offline, sem assinatura, sem conta, sem anúncios e sem marca d'água.",
+      "h1": "Um scanner de documentos offline e sem assinatura",
+      "intro": "O PaperTidy escaneia, reconhece texto e monta PDFs no seu iPhone ou iPad. Ele não tem conta nem plano pago e não envia seus documentos para nenhum servidor.",
+      "facts": [
+        ["Preço", "Grátis. Sem assinatura e sem compras dentro do app."],
+        ["Publicidade", "Nenhuma"],
+        ["Conta", "Nenhuma"],
+        ["Marca d'água", "Nenhuma"],
+        ["Onde os documentos ficam", "No armazenamento do app, no seu aparelho"],
+        ["Uso de internet", "Nenhum para escanear, reconhecer texto ou usar as ferramentas de PDF"],
+        ["Estatísticas", "Anônimas, desativadas a menos que você as ative, e nunca incluem o conteúdo dos documentos"],
+        ["Backups", "Incluídos no backup do seu iPhone ou no backup do aparelho no iCloud, se você usar um"]
+      ],
+      "steps": [
+        "Instale o PaperTidy e abra o app. Não há nenhum cadastro a fazer.",
+        "Escaneie ou importe documentos, com ou sem conexão.",
+        "Deixe **Share anonymous analytics** desativado em **Settings** se quiser que o app não envie nada.",
+        "Compartilhe um PDF só quando você decidir, pelo menu de compartilhamento ou pelo app Arquivos.",
+        "Para remover tudo, use **Delete all local documents** em **Settings**."
+      ],
+      "limits": [
+        "Não sincroniza documentos entre aparelhos nem faz backup deles em uma nuvem própria.",
+        "Não bloqueia o app com Face ID nem com código.",
+        "Apagar documentos no app não remove as cópias que você já compartilhou ou salvou em outro lugar."
+      ],
+      "faq": [
+        { "q": "O PaperTidy é mesmo gratuito?", "a": "Sim. Não há assinatura, compras dentro do app nem upgrade pago, e nenhum recurso fica bloqueado." },
+        { "q": "Funciona no modo avião?", "a": "Sim. O escaneamento, o reconhecimento de texto, as tarjas, a compressão e a criação de PDFs funcionam no aparelho." },
+        { "q": "Que dados o app envia?", "a": "Nenhum, por padrão. Se você ativar as estatísticas anônimas, ele envia eventos de uso, como o fato de um escaneamento ter sido concluído, e nunca o conteúdo, os títulos ou as imagens dos documentos." },
+        { "q": "Meus documentos escaneados entram no backup do iCloud?", "a": "Se você usa o backup do iPhone ou o backup do aparelho no iCloud, os documentos do app são incluídos como os dados de outros apps. O PaperTidy em si não tem sincronização na nuvem." }
+      ]
+    },
+    "receipt": {
+      "slug": "escanear-recibos",
+      "name": "Recibos",
+      "summary": "Estabelecimento, data, total, imposto e moeda, além dos totais mensais.",
+      "title": "Scanner de recibos para iPhone: recibos em PDF | PaperTidy",
+      "description": "Escaneie recibos para PDF pesquisável no iPhone. O PaperTidy sugere estabelecimento, data, total e imposto e exporta os totais mensais em CSV. Grátis.",
+      "h1": "Escaneie recibos para PDF e acompanhe os totais",
+      "intro": "O PaperTidy escaneia um recibo para PDF e, com o reconhecimento de texto ativado, sugere o estabelecimento, a data, o total, o imposto e a moeda. Os valores confirmados são somados em totais mensais que você pode compartilhar em CSV.",
+      "facts": [
+        ["Categoria no app", "Recibo (Receipt)"],
+        ["Campos sugeridos", "Estabelecimento, data, total, imposto e moeda (Merchant, Date, Total, Tax, Currency)"],
+        ["Totais mensais", "Por moeda, a partir dos valores que você confirmou"],
+        ["Exportação", "PDF, CSV de campos e CSV de totais de recibos"],
+        ["Nome de arquivo sugerido", "Tipo, fornecedor e data, quando o título ainda é genérico"],
+        ["Requisito", "Reconhecimento automático após escanear ou importar (Auto-recognize after scan or import) ativado, para os campos e os totais"]
+      ],
+      "steps": [
+        "Ative **Auto-recognize after scan or import** em **Settings**.",
+        "Toque em **Scan** e capture o recibo. Alise os recibos compridos para que o total apareça no enquadramento.",
+        "Abra o documento e toque em **Recognized text** para ver a categoria e os campos sugeridos.",
+        "Corrija o que estiver errado e toque em **Confirm** em cada campo.",
+        "Salve o PDF ou filtre a aba Arquivos (Files) por Recibo (Receipt) para ver **Receipt totals**."
+      ],
+      "limits": [
+        "Não lê os itens um a um.",
+        "Não converte moedas nem se conecta a softwares de despesas ou de contabilidade.",
+        "As sugestões de categoria e de campos dependem de termos em inglês. Para recibos em outros idiomas, escolha a categoria e preencha os campos você mesmo.",
+        "Papel térmico desbotado pode não ser bem reconhecido."
+      ],
+      "faq": [
+        { "q": "O PaperTidy consegue somar meus recibos?", "a": "Sim. Os valores que você confirma são somados por mês e por moeda no cartão **Receipt totals**, que você pode compartilhar em CSV." },
+        { "q": "Ele lê o total automaticamente?", "a": "Ele sugere o total, a data, o estabelecimento e o imposto a partir do texto reconhecido. As sugestões podem estar erradas, por isso cada campo tem um botão **Confirm**." },
+        { "q": "Posso usá-lo para pedidos de reembolso de despesas?", "a": "Você pode escanear cada recibo para PDF e compartilhar os campos em CSV. Cabe a você verificar se isso atende às regras do seu empregador ou do fisco." },
+        { "q": "Funciona com recibos em espanhol ou em outros idiomas?", "a": "O escaneamento e o PDF pesquisável funcionam com texto impresso em alfabeto latino. As sugestões automáticas de categoria e de campos procuram palavras em inglês, então conte com defini-las manualmente." }
+      ]
+    },
+    "invoice": {
+      "slug": "escanear-faturas",
+      "name": "Faturas",
+      "summary": "Número da fatura, fornecedor, valor e data de vencimento.",
+      "title": "Scanner de faturas para iPhone: faturas em PDF | PaperTidy",
+      "description": "Escaneie faturas em papel para PDF pesquisável no iPhone e no iPad. O PaperTidy sugere número da fatura, fornecedor, valor e vencimento. Grátis, offline.",
+      "h1": "Escaneie faturas para PDF",
+      "intro": "O PaperTidy transforma uma fatura em papel em um PDF pesquisável e sugere o número da fatura, o fornecedor, o valor e a data de vencimento, que você pode confirmar e exportar.",
+      "facts": [
+        ["Categoria no app", "Fatura (Invoice)"],
+        ["Campos sugeridos", "Número da fatura, fornecedor, valor e data de vencimento (Invoice number, Vendor, Amount, Due date)"],
+        ["Data de vencimento", "Pode virar um lembrete local"],
+        ["Verificação de várias páginas", "Sinaliza um número de fatura ou um valor que muda de uma página para outra"],
+        ["Exportação", "PDF e CSV de campos"],
+        ["Requisito", "Reconhecimento automático após escanear ou importar (Auto-recognize after scan or import) ativado, para os campos"]
+      ],
+      "steps": [
+        "Ative **Auto-recognize after scan or import** em **Settings**.",
+        "Escaneie todas as páginas da fatura em um único escaneamento.",
+        "Abra o documento e toque em **Recognized text**.",
+        "Confira o número da fatura, o fornecedor, o valor e a data de vencimento e toque em **Confirm** em cada um.",
+        "Toque em **Set reminder…** se quiser um alerta antes do vencimento e depois salve o PDF."
+      ],
+      "limits": [
+        "Não cria nem envia faturas. Ele escaneia faturas que já existem.",
+        "Não lê os itens nem o detalhamento de impostos.",
+        "As sugestões dependem de termos em inglês, como “invoice” e “due date”. Para outros idiomas, preencha os campos você mesmo."
+      ],
+      "faq": [
+        { "q": "Consigo encontrar uma fatura depois pelo número?", "a": "Sim. Com o reconhecimento de texto ativado, a pesquisa encontra o texto da página e os campos confirmados, incluindo o número da fatura." },
+        { "q": "Posso ser lembrado antes do vencimento de uma fatura?", "a": "Sim. Quando uma data de vencimento é encontrada, **Set reminder…** a propõe para um lembrete local." },
+        { "q": "Como o PDF é nomeado?", "a": "Se você não deu nome ao documento, o app sugere um nome formado pelo tipo, pelo fornecedor e pela data, que você pode mudar." }
+      ]
+    },
+    "id-card": {
+      "slug": "escanear-documento-de-identidade",
+      "name": "Carteiras de identidade",
+      "summary": "Escaneie os dois lados, leia a zona de leitura mecânica, tarje e proteja.",
+      "title": "Escanear identidade para PDF no iPhone, offline | PaperTidy",
+      "description": "Escaneie sua carteira de identidade para PDF no iPhone, sem upload. O PaperTidy lê a zona de leitura mecânica e permite tarjar e proteger o PDF.",
+      "h1": "Escaneie uma carteira de identidade para PDF",
+      "intro": "O PaperTidy escaneia um documento de identidade no seu aparelho, sem upload. Quando o cartão tem uma zona de leitura mecânica, ele pode sugerir o nome, o número do documento, a data de nascimento e a data de validade.",
+      "facts": [
+        ["Categoria no app", "Documento de identidade (Identity Document)"],
+        ["Campos sugeridos", "Nome, número do documento, data de nascimento e data de validade (Name, Document number, Date of birth, Expiry date)"],
+        ["Zona de leitura mecânica", "Lê o formato de três linhas usado em carteiras de identidade (ICAO 9303 TD1) e confere os dígitos verificadores"],
+        ["Dois lados", "Escaneie a frente e o verso como duas páginas. Não há um modo específico para frente e verso."],
+        ["Antes de compartilhar", "Tarje os dados que você não precisa mostrar e adicione uma senha"],
+        ["Upload", "Nenhum. O processamento é feito no aparelho."]
+      ],
+      "steps": [
+        "Toque em **Scan** e capture a frente do cartão e depois o verso, como duas páginas.",
+        "Para receber sugestões de campos, ative **Auto-recognize after scan or import** em **Settings** e abra **Recognized text**.",
+        "Toque em **Annotate** e depois em **Redact** para cobrir tudo o que o destinatário não precisa ver.",
+        "Crie o PDF e ative **Password-protect when sharing**.",
+        "Use **Expiry reminder** para ser avisado antes de o documento vencer."
+      ],
+      "limits": [
+        "Não verifica se um documento de identidade é autêntico e não é um serviço de verificação de identidade.",
+        "Não lê automaticamente cartões sem zona de leitura mecânica e não lê os códigos de barras de carteiras de motorista.",
+        "Não coloca os dois lados em uma única página.",
+        "Não bloqueia o app em si. O documento escaneado original continua legível dentro do app."
+      ],
+      "faq": [
+        { "q": "É seguro escanear minha identidade com o PaperTidy?", "a": "O documento escaneado é processado e guardado no seu aparelho e não é enviado a nenhum servidor. Ele só sai do app quando você o compartilha. Qualquer pessoa que consiga desbloquear seu telefone pode abrir o app, já que ele não tem um bloqueio próprio." },
+        { "q": "Como escaneio os dois lados de uma carteira de identidade?", "a": "Capture a frente e o verso como duas páginas no mesmo escaneamento. Elas viram um PDF de duas páginas." },
+        { "q": "Posso ocultar o número da minha identidade antes de enviar uma cópia?", "a": "Sim. Use **Redact** em **Annotate**. No PDF que você cria, a área fica coberta de preto e sem texto pesquisável por baixo." },
+        { "q": "Ele lê os dados do cartão?", "a": "Em cartões com uma zona de leitura mecânica de três linhas, ele sugere o nome, o número do documento, a data de nascimento e a data de validade. Compare com o cartão." }
+      ]
+    },
+    "passport": {
+      "slug": "escanear-passaporte",
+      "name": "Passaportes e vistos",
+      "summary": "Escaneie a página da foto, leia as linhas de código e crie um lembrete de renovação.",
+      "title": "Escanear passaporte para PDF no iPhone, offline | PaperTidy",
+      "description": "Escaneie a página da foto do passaporte para PDF no iPhone, sem upload. O PaperTidy lê as linhas de leitura mecânica e pode avisar antes do vencimento.",
+      "h1": "Escaneie um passaporte para PDF",
+      "intro": "O PaperTidy escaneia uma página do passaporte para PDF no seu aparelho. Ele consegue ler as duas linhas de leitura mecânica na parte de baixo da página da foto e lembrar você antes de o passaporte vencer.",
+      "facts": [
+        ["Categoria no app", "Passaporte / Visto (Passport / Visa)"],
+        ["Campos sugeridos", "Nome, número do documento, data de emissão e data de validade (Name, Document number, Issue date, Expiry date)"],
+        ["Zona de leitura mecânica", "Lê o formato de duas linhas dos passaportes (ICAO 9303 TD3) e confere os dígitos verificadores"],
+        ["Lembrete de vencimento", "90, 30, 14, 7, 3 ou 1 dia antes, e no próprio dia"],
+        ["Antes de compartilhar", "Adicione uma senha à cópia do PDF que você envia"],
+        ["Upload", "Nenhum. O processamento é feito no aparelho."]
+      ],
+      "steps": [
+        "Toque em **Scan** e capture a página da foto, mantendo no enquadramento as duas linhas de código da parte de baixo.",
+        "Para receber sugestões de campos, ative **Auto-recognize after scan or import** em **Settings** e abra **Recognized text**.",
+        "Toque em **Expiry reminder**, confirme a data e toque em **Save reminder**.",
+        "Crie o PDF e ative **Password-protect when sharing** antes de enviá-lo."
+      ],
+      "limits": [
+        "Não faz fotos para passaporte e não verifica os requisitos da foto.",
+        "Não verifica se um passaporte é autêntico.",
+        "Uma cópia escaneada não é um documento de viagem. Verifique o que o destinatário aceita.",
+        "Não bloqueia o app em si."
+      ],
+      "faq": [
+        { "q": "O passaporte escaneado é enviado para algum lugar?", "a": "Não. Ele é processado e guardado no aparelho e só sai do app quando você o compartilha." },
+        { "q": "O PaperTidy pode me lembrar de renovar o passaporte?", "a": "Sim. Crie um lembrete de vencimento para 90 dias antes ou para qualquer uma das outras opções. Alguns países exigem vários meses de validade, então confira a regra da sua viagem e escolha o lembrete de acordo." },
+        { "q": "Ele lê o número do passaporte?", "a": "Ele lê as linhas de leitura mecânica e sugere o nome, o número do documento e a data de validade. Compare com o passaporte." },
+        { "q": "Posso enviar uma cópia protegida a uma agência de viagens ou embaixada?", "a": "Sim. Ative **Password-protect when sharing** e passe a senha ao destinatário separadamente." }
+      ]
+    },
+    "bank-statement": {
+      "slug": "escanear-extratos-bancarios",
+      "name": "Extratos bancários",
+      "summary": "Escaneie extratos, oculte números de conta e proteja o PDF.",
+      "title": "Escanear extratos bancários em PDF e tarjar dados | PaperTidy",
+      "description": "Escaneie extratos bancários para PDF no iPhone, tarje números de conta e transações que não precisa mostrar e proteja o arquivo. No aparelho e grátis.",
+      "h1": "Escaneie e tarje extratos bancários",
+      "intro": "O PaperTidy escaneia extratos em papel para PDF no seu aparelho. Antes de enviar um extrato, você pode tarjar números de conta e transações que não vêm ao caso e adicionar uma senha.",
+      "facts": [
+        ["Categoria no app", "Extrato bancário (Bank Statement)"],
+        ["Campos sugeridos", "Banco, período do extrato e final da conta (Bank, Statement period, Account suffix)"],
+        ["Sugestões automáticas de tarja", "Números de conta, números de cartão e outras sequências longas de dígitos"],
+        ["Verificação de várias páginas", "Sinaliza um final de conta que muda de uma página para outra"],
+        ["Antes de compartilhar", "Tarje e depois proteja com senha a cópia compartilhada"],
+        ["Upload", "Nenhum. O processamento é feito no aparelho."]
+      ],
+      "steps": [
+        "Escaneie todas as páginas do extrato em um único escaneamento ou importe o PDF do seu banco.",
+        "Toque em **Annotate** e depois em **Detect sensitive text** e revise as tarjas sugeridas.",
+        "Use **Redact** para cobrir tudo o mais que o destinatário não precisa ver e toque em **Done**.",
+        "Crie o PDF e ative **Password-protect when sharing**.",
+        "Compartilhe o PDF ou salve-o no app Arquivos."
+      ],
+      "limits": [
+        "Não se conecta ao seu banco e não baixa extratos.",
+        "Não extrai as transações uma a uma para uma planilha.",
+        "A ocultação não é certificada. Confira o PDF exportado página por página antes de enviá-lo.",
+        "Os PDFs importados têm limite de 40 MB por arquivo e 100 páginas por importação."
+      ],
+      "faq": [
+        { "q": "Posso tarjar transações em um extrato bancário?", "a": "Sim. Desenhe uma tarja sobre cada linha. No PDF que você cria, a área fica coberta de preto e o texto pesquisável sob ela é removido." },
+        { "q": "Um extrato com tarjas é aceito como comprovante de renda ou de residência?", "a": "Isso depende de quem pede. Alguns aceitam extratos com tarjas e outros não, então pergunte antes." },
+        { "q": "Posso tarjar um extrato que baixei em PDF?", "a": "Sim. Importe o PDF para o PaperTidy, tarje e crie um novo PDF." },
+        { "q": "Meu extrato é enviado a algum servidor para ser processado?", "a": "Não. O escaneamento, as tarjas e a criação do PDF funcionam no aparelho." }
+      ]
+    },
+    "utility-bill": {
+      "slug": "escanear-contas-de-consumo",
+      "name": "Contas de consumo",
+      "summary": "Prestadora, valor, período de cobrança e data de vencimento.",
+      "title": "Escanear contas de consumo para PDF no iPhone | PaperTidy",
+      "description": "Escaneie contas de luz, água, gás ou internet para PDF pesquisável. O PaperTidy sugere prestadora, valor, período de cobrança e vencimento. Grátis.",
+      "h1": "Escaneie contas de consumo para PDF",
+      "intro": "O PaperTidy escaneia uma conta de consumo para um PDF pesquisável e sugere a prestadora, o valor, o período de cobrança e a data de vencimento, para que você possa arquivá-la e ser lembrado antes do vencimento.",
+      "facts": [
+        ["Categoria no app", "Conta de consumo (Utility Bill)"],
+        ["Campos sugeridos", "Prestadora, valor, período de cobrança e data de vencimento (Provider, Amount, Billing period, Due date)"],
+        ["Data de vencimento", "Pode virar um lembrete local"],
+        ["Para limites de envio pequenos", "Comprimir PDF (Compress PDF) cria uma cópia menor"],
+        ["Antes de compartilhar", "Tarje o número da conta se ele não for necessário"],
+        ["Requisito", "Reconhecimento automático após escanear ou importar (Auto-recognize after scan or import) ativado, para os campos"]
+      ],
+      "steps": [
+        "Ative **Auto-recognize after scan or import** em **Settings**.",
+        "Escaneie a conta, incluindo a página que mostra seu nome e endereço, se você precisar dela como comprovante de residência.",
+        "Abra **Recognized text**, confira os campos e toque em **Confirm**.",
+        "Toque em **Set reminder…** para a data de vencimento, se quiser um alerta.",
+        "Salve o PDF ou use **Compress PDF** se um formulário de envio limitar o tamanho do arquivo."
+      ],
+      "limits": [
+        "Não paga contas nem se conecta à sua conta na prestadora.",
+        "Não consegue comprimir para um tamanho de arquivo exato.",
+        "As sugestões dependem de termos em inglês. Para contas em outros idiomas, escolha a categoria e preencha os campos você mesmo."
+      ],
+      "faq": [
+        { "q": "Posso usar uma conta escaneada como comprovante de residência?", "a": "Muitas organizações aceitam um PDF nítido de uma conta recente, mas cada uma define suas regras sobre data, formato e se uma cópia escaneada é permitida. Confirme com quem está pedindo." },
+        { "q": "Como deixo o arquivo pequeno o bastante para um formulário de envio?", "a": "Abra **Compress PDF** e escolha **Small File (Fast Transfer)** ou reduza a qualidade até a estimativa caber no limite." },
+        { "q": "Posso ocultar o número da minha conta?", "a": "Sim. Use **Redact** em **Annotate** antes de criar o PDF." }
+      ]
+    },
+    "contract": {
+      "slug": "escanear-contratos",
+      "name": "Contratos",
+      "summary": "Escaneie contratos longos, assine uma página e acompanhe a data de término.",
+      "title": "Escanear e assinar contratos no iPhone, grátis | PaperTidy",
+      "description": "Escaneie um contrato de várias páginas para PDF pesquisável no iPhone, insira uma assinatura desenhada e crie um lembrete antes do término. Grátis.",
+      "h1": "Escaneie e assine contratos",
+      "intro": "O PaperTidy escaneia contratos de aluguel, acordos e outros contratos para um PDF pesquisável. Você pode colocar uma assinatura desenhada em uma página e criar um lembrete antes do término do contrato.",
+      "facts": [
+        ["Categoria no app", "Contrato (Contract)"],
+        ["Campos sugeridos", "Emissor, nome, data de emissão e data de validade (Issuer, Name, Issue date, Expiry date)"],
+        ["Páginas", "24 por escaneamento. Em contratos mais longos, adicione mais escaneamentos ao mesmo documento."],
+        ["Assinatura", "Desenhada na tela e colocada como um carimbo"],
+        ["Pesquisável", "Sim, o PDF inclui uma camada de texto para o texto impresso"],
+        ["Data de término", "Pode virar um lembrete local"]
+      ],
+      "steps": [
+        "Toque em **Scan** e capture as páginas em ordem. Se forem mais de 24 páginas, toque em **Add** no visualizador e continue.",
+        "Toque em **Annotate** e depois em **Sign** para colocar sua assinatura na página de assinaturas.",
+        "Toque em **Expiry reminder** e defina a data de término ou de renovação.",
+        "Crie o PDF e compartilhe."
+      ],
+      "limits": [
+        "Não oferece assinatura eletrônica certificada nem coleta assinaturas de outras pessoas.",
+        "Não compara versões nem controla alterações.",
+        "Não dá orientação jurídica nem analisa as cláusulas de um contrato."
+      ],
+      "faq": [
+        { "q": "Posso escanear um contrato com mais de 24 páginas?", "a": "Sim. Escaneie as primeiras 24 páginas, toque em **Add** no visualizador de documentos e escolha **Capture with Camera** para continuar no mesmo documento." },
+        { "q": "Posso procurar uma cláusula no contrato escaneado?", "a": "Sim. O PDF tem uma camada de texto para o texto impresso, então você pode pesquisar nele em um leitor de PDF. A pesquisa dentro do app exige que o reconhecimento de texto esteja ativado nos ajustes do app (Settings)." },
+        { "q": "Uma assinatura colocada com o PaperTidy tem valor jurídico?", "a": "É uma imagem desenhada da sua assinatura. Se isso basta depende do contrato e da lei aplicável; alguns contratos exigem assinatura eletrônica certificada ou assinatura de próprio punho." }
+      ]
+    },
+    "insurance": {
+      "slug": "escanear-documentos-de-seguro",
+      "name": "Documentos de seguro",
+      "summary": "Tenha apólices e cartões sempre à mão, com um lembrete de renovação.",
+      "title": "Escanear apólices e cartões de seguro para PDF | PaperTidy",
+      "description": "Escaneie apólices, certificados e cartões de seguro para PDF no iPhone. O PaperTidy sugere seguradora, número da apólice e validade e envia lembretes.",
+      "h1": "Escaneie documentos de seguro para PDF",
+      "intro": "O PaperTidy guarda no seu aparelho apólices, certificados e cartões de seguro escaneados como PDFs pesquisáveis e pode lembrar você antes de uma apólice vencer.",
+      "facts": [
+        ["Categoria no app", "Seguro (Insurance)"],
+        ["Campos sugeridos", "Seguradora, número do documento, data de emissão e data de validade (Provider, Document number, Issue date, Expiry date)"],
+        ["Lembrete de renovação", "90, 30, 14, 7, 3 ou 1 dia antes, e no próprio dia"],
+        ["Disponível offline", "Sim, os documentos ficam guardados no aparelho"],
+        ["Exportação", "PDF, com senha opcional na cópia compartilhada"],
+        ["Requisito", "Reconhecimento automático após escanear ou importar (Auto-recognize after scan or import) ativado, para os campos"]
+      ],
+      "steps": [
+        "Ative **Auto-recognize after scan or import** em **Settings**.",
+        "Escaneie a página de resumo da apólice ou o cartão.",
+        "Abra **Recognized text** e confirme a seguradora, o número do documento e as datas.",
+        "Toque em **Expiry reminder** e depois em **Save reminder**.",
+        "Salve ou compartilhe o PDF quando precisar enviar um comprovante de cobertura."
+      ],
+      "limits": [
+        "Não abre sinistros nem se conecta a uma seguradora.",
+        "Não guarda cartões na Carteira da Apple.",
+        "As sugestões dependem de termos em inglês. Preencha os campos você mesmo em documentos em outros idiomas."
+      ],
+      "faq": [
+        { "q": "Posso ser lembrado antes de o meu seguro vencer?", "a": "Sim. Crie um lembrete de vencimento para a data de renovação e escolha com quantos dias de antecedência quer ser avisado." },
+        { "q": "Consigo abrir minha apólice sem sinal?", "a": "Sim. Os documentos ficam guardados no app, no seu aparelho, e abrem offline." },
+        { "q": "Como envio fotos e formulários de um sinistro em um único arquivo?", "a": "Importe as fotos e escaneie os formulários em um só documento, ou junte documentos separados com **PDF Tools**, e depois compartilhe o PDF." }
+      ]
+    },
+    "medical": {
+      "slug": "escanear-documentos-medicos",
+      "name": "Documentos médicos",
+      "summary": "Escaneie exames e cartas com privacidade, tarje e proteja antes de compartilhar.",
+      "title": "Escanear documentos médicos em PDF com privacidade | PaperTidy",
+      "description": "Escaneie exames, receitas e cartas médicas para PDF no iPhone, sem upload. Tarje dados e proteja o arquivo com senha antes de compartilhar.",
+      "h1": "Escaneie documentos médicos para PDF",
+      "intro": "O PaperTidy escaneia resultados de exames, receitas e cartas no seu aparelho, sem upload. Você pode tarjar dados e adicionar uma senha antes de enviar uma cópia.",
+      "facts": [
+        ["Categoria no app", "Médico (Medical)"],
+        ["Campos sugeridos", "Emissor, nome, data e tipo de documento (Issuer, Name, Date, Document type)"],
+        ["Upload", "Nenhum. O processamento é feito no aparelho."],
+        ["Antes de compartilhar", "Tarje os dados de que o destinatário não precisa e adicione uma senha"],
+        ["Pesquisável", "Sim, para texto impresso"],
+        ["Anotações manuscritas", "Escaneadas como imagens; a escrita à mão não é reconhecida"]
+      ],
+      "steps": [
+        "Toque em **Scan** e capture cada página.",
+        "Toque em **Annotate** e depois em **Redact** para cobrir tudo o que você não quer compartilhar.",
+        "Crie o PDF e ative **Password-protect when sharing**.",
+        "Compartilhe o PDF com seu médico ou sua seguradora e passe a senha separadamente."
+      ],
+      "limits": [
+        "Não lê texto manuscrito, como receitas escritas à mão.",
+        "Não se conecta a hospitais nem a portais do paciente.",
+        "Não é um sistema certificado de prontuários médicos. Verifique as regras que se aplicam a você antes de usá-lo no trabalho.",
+        "Não bloqueia o app em si."
+      ],
+      "faq": [
+        { "q": "Meus documentos médicos escaneados são enviados a algum servidor?", "a": "Não. Eles são processados e guardados no seu aparelho e só saem do app quando você os compartilha." },
+        { "q": "Posso reunir vários resultados em um único PDF para meu médico?", "a": "Sim. Escaneie todos em um só documento ou junte documentos separados com **PDF Tools**." },
+        { "q": "O PaperTidy lê uma receita escrita à mão?", "a": "Não. Ele escaneia a página como imagem; só o texto impresso é reconhecido." }
+      ]
+    },
+    "education": {
+      "slug": "escanear-certificados-e-diplomas",
+      "name": "Certificados e diplomas",
+      "summary": "Escaneie certificados e históricos escolares para inscrições.",
+      "title": "Escanear certificados e diplomas para PDF | PaperTidy",
+      "description": "Escaneie diplomas, certificados e históricos para PDF no iPhone para inscrições. Comprima o arquivo para caber no limite de envio. Sem marca d'água.",
+      "h1": "Escaneie certificados e diplomas para PDF",
+      "intro": "O PaperTidy escaneia diplomas, certificados e históricos escolares para um PDF limpo, sem marca d'água, e pode criar uma cópia menor quando um formulário de inscrição limita o tamanho do arquivo.",
+      "facts": [
+        ["Categoria no app", "Educação (Education)"],
+        ["Campos sugeridos", "Emissor, título e data de emissão (Issuer, Title, Issue date)"],
+        ["Cor", "Filtros Original, Documento automático, Cor, Cinza e P&B (Original, Auto Doc, Color, Gray, B&W)"],
+        ["Para limites de envio", "Comprimir PDF (Compress PDF) cria uma cópia menor"],
+        ["Marca d'água", "Nenhuma"],
+        ["Vários documentos", "Junte-os em um único PDF com as ferramentas de PDF (PDF Tools)"]
+      ],
+      "steps": [
+        "Toque em **Scan** e capture o certificado em uma superfície plana e com iluminação uniforme.",
+        "Toque em **Edit** e depois em **Crop** ou **Enhance** para endireitar a página e escolher um filtro.",
+        "Crie o PDF.",
+        "Se o formulário tiver limite de tamanho, use **Compress PDF** e compartilhe a cópia menor.",
+        "Para enviar vários certificados em um único arquivo, use **Merge** em **PDF Tools**."
+      ],
+      "limits": [
+        "Um documento escaneado não é uma cópia autenticada. Algumas instituições pedem cópias autenticadas em cartório.",
+        "Não traduz documentos.",
+        "Não consegue comprimir para um tamanho de arquivo exato."
+      ],
+      "faq": [
+        { "q": "As universidades aceitam um certificado escaneado?", "a": "Muitas aceitam um PDF nítido na inscrição e pedem os originais ou cópias autenticadas depois. Confira as instruções da instituição em que você está se inscrevendo." },
+        { "q": "Como fico abaixo de um limite de envio de 2 MB?", "a": "Use **Compress PDF** com a predefinição **Balanced (Email & Web)** ou **Small File (Fast Transfer)** e confira o tamanho estimado antes de comprimir." },
+        { "q": "Devo escanear um certificado em cores?", "a": "Use **Original** ou **Color** para manter selos e carimbos visíveis. **B&W** gera o menor arquivo, mas elimina as cores." }
+      ]
+    },
+    "employment": {
+      "slug": "escanear-holerites",
+      "name": "Holerites e documentos de trabalho",
+      "summary": "Escaneie holerites e cartas e oculte o que não é necessário.",
+      "title": "Escanear holerites e documentos de trabalho em PDF | PaperTidy",
+      "description": "Escaneie holerites, cartas de oferta e documentos de trabalho para PDF no iPhone. Tarje dados que não precisa compartilhar e proteja o arquivo. Grátis.",
+      "h1": "Escaneie holerites e documentos de trabalho",
+      "intro": "O PaperTidy escaneia holerites, cartas de oferta e outros documentos de trabalho para PDF no seu aparelho. Você pode tarjar dados de que o destinatário não precisa e adicionar uma senha.",
+      "facts": [
+        ["Categoria no app", "Emprego (Employment)"],
+        ["Campos sugeridos", "Emissor, nome, período do demonstrativo e total (Issuer, Name, Statement period, Total)"],
+        ["Antes de compartilhar", "Tarje os números que você não precisa mostrar e adicione uma senha"],
+        ["Vários meses", "Escaneie em um só documento ou junte com as ferramentas de PDF (PDF Tools)"],
+        ["Upload", "Nenhum. O processamento é feito no aparelho."],
+        ["Requisito", "Reconhecimento automático após escanear ou importar (Auto-recognize after scan or import) ativado, para os campos"]
+      ],
+      "steps": [
+        "Toque em **Scan** e capture os holerites, uma página para cada.",
+        "Toque em **Annotate** e depois em **Redact** para cobrir dados como um número fiscal ou de conta bancária, se não forem exigidos.",
+        "Crie o PDF e ative **Password-protect when sharing**.",
+        "Compartilhe o PDF com o proprietário do imóvel, o banco ou a agência que o pediu."
+      ],
+      "limits": [
+        "Não calcula salário nem impostos.",
+        "Não se conecta a sistemas de folha de pagamento.",
+        "A ocultação não é certificada. Confira o PDF exportado antes de enviá-lo."
+      ],
+      "faq": [
+        { "q": "Posso enviar três meses de holerites em um único PDF?", "a": "Sim. Escaneie todos em um único documento ou junte documentos separados com **PDF Tools**." },
+        { "q": "Posso ocultar o número da minha conta bancária em um holerite?", "a": "Sim. Use **Redact** em **Annotate**. Antes, pergunte ao destinatário se ele aceita holerites com tarjas." },
+        { "q": "Meu holerite é enviado a algum servidor para ser processado?", "a": "Não. Tudo funciona no aparelho." }
+      ]
+    }
+  }
+}

@@ -1,14 +1,10 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { pageSeo, site } from "../site.config";
-import { pathTo } from "../lib/paths";
-import { pageCanonical, webPageJsonLd } from "../lib/seo";
+import { site } from "../site.config";
 
-const seo = pageSeo.privacy;
-const jsonLd = webPageJsonLd(`${seo.title} · ${site.name}`, seo.description, pageCanonical("/privacy"));
 ---
 
-<BaseLayout title={seo.title} description={seo.description} ogType="article" jsonLd={jsonLd} narrow>
+<BaseLayout title="Privacy Policy · PaperTidy" description="How PaperTidy handles your scans, camera access, optional analytics and on-device storage on iPhone and iPad." narrow>
   <article class="prose">
     <header class="doc-header">
       <h1>Privacy Policy</h1>
@@ -111,7 +107,7 @@ const jsonLd = webPageJsonLd(`${seo.title} · ${site.name}`, seo.description, pa
     <p>
       {site.name} does not require a user account. We do not collect contact information through the app unless you contact us
       voluntarily. We do not use the advertising identifier (IDFA) or track you across other companies’ apps and websites for
-      advertising. This version of {site.name} does not perform OCR or send your documents to the cloud for processing. We do not
+      advertising. Text recognition (OCR) runs on your device; {site.name} does not send your documents to the cloud for processing. We do not
       sell your personal information.
     </p>
 
@@ -229,8 +225,8 @@ const jsonLd = webPageJsonLd(`${seo.title} · ${site.name}`, seo.description, pa
     </p>
 
     <nav class="prose-nav" aria-label="Related">
-      <a href={pathTo("/support")}>Help &amp; Support</a>
-      <a href={pathTo("/")}>Back to home</a>
+      <a href="/support/">Help &amp; Support</a>
+      <a href="/">Back to home</a>
     </nav>
   </article>
 </BaseLayout>

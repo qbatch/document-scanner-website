@@ -1,0 +1,16 @@
+---
+import { type Lang } from "../data/i18n";
+import { appStoreLink, content } from "../data/topics";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const ui = content(lang).ui;
+---
+
+<div class="download-row">
+  <a class="btn btn--primary" href={appStoreLink(lang)} rel="noopener">{ui.download}</a>
+  <span class="download-note">{ui.downloadNote}</span>
+</div>

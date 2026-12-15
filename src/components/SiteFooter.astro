@@ -1,62 +1,44 @@
 ---
-import { site, stores, getPublishedStores } from "../site.config";
-import { pathTo } from "../lib/paths";
+import { site } from "../site.config";
+import { type Lang } from "../data/i18n";
+import { appStoreLink, content, directoryPath, landingPath } from "../data/topics";
 
-const helpLinks = [
-  { route: "/privacy", label: "Privacy" },
-  { route: "/support", label: "Support" },
-];
+interface Props {
+  lang: Lang;
+}
 
-const storeLinks = getPublishedStores().map((store) => ({
-  href: store.href,
-  label: store.name,
-  external: true,
-}));
+const { lang } = Astro.props;
+const ui = content(lang).ui;
 ---
 
 <footer class="site-footer">
   <div class="container site-footer__inner">
     <div class="footer-col footer-col--brand">
       <p class="footer-brand">{site.name}</p>
-      <p class="footer-tagline">Document Scanner</p>
-      <p class="footer-platforms">{site.platformsLabel}</p>
+      <p class="footer-tagline">{ui.brandTag}</p>
+      <p class="footer-platforms">{ui.platforms}</p>
     </div>
 
-    <nav class="footer-col" aria-label="Help and legal">
-      <p class="footer-col__title">Help</p>
+    <nav class="footer-col" aria-label={ui.footerSite}>
+      <p class="footer-col__title">{ui.footerSite}</p>
       <ul class="footer-menu">
-        {
-          helpLinks.map(({ route, label }) => (
-            <li>
-              <a href={pathTo(route)}>{label}</a>
-            </li>
-          ))
-        }
+        <li><a href={landingPath(lang)}>{ui.navHome}</a></li>
+        <li><a href={directoryPath(lang)}>{ui.navGuidesLong}</a></li>
+        <li><a href="/support/">{ui.navSupport}</a></li>
+        <li><a href="/privacy/">{ui.navPrivacy}</a></li>
       </ul>
     </nav>
 
-    <nav class="footer-col" aria-label="Download">
-      <p class="footer-col__title">Download</p>
+    <nav class="footer-col" aria-label={ui.footerDownload}>
+      <p class="footer-col__title">{ui.footerDownload}</p>
       <ul class="footer-menu">
-        {
-          storeLinks.map(({ href, label, external }) => (
-            <li>
-              <a href={href} rel={external ? "noopener noreferrer" : undefined}>
-                {label}
-              </a>
-            </li>
-          ))
-        }
+        <li><a href={appStoreLink(lang)} rel="noopener">App Store</a></li>
       </ul>
     </nav>
 
     <div class="footer-col footer-col--legal">
-      <p class="footer-fine">
-        Contact: use the support email on the {stores.ios.name} listing for help or privacy requests.
-      </p>
-      <p class="footer-fine footer-fine--copy">
-        © {site.copyrightYear} {site.name}. Apple, iPhone, iPad, and App Store are trademarks of Apple Inc.
-      </p>
+      <p class="footer-fine">{ui.footerContact}</p>
+      <p class="footer-fine footer-fine--copy">© {site.copyrightYear} {site.name}. {ui.trademark}</p>
     </div>
   </div>
 </footer>

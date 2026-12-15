@@ -6,11 +6,11 @@
   "packageManager": "yarn@1.22.22",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/verify-base-path.mjs",
-    "preview": "astro preview"
+    "build": "astro build && node scripts/qa.mjs",
+    "preview": "astro preview",
+    "qa": "node scripts/qa.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "3.2.1",
     "astro": "^4.16.18"
   }
 }
