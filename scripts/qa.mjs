@@ -20,7 +20,8 @@ function walk(dir, out = []) {
   for (const name of readdirSync(dir)) {
     const path = join(dir, name);
     if (statSync(path).isDirectory()) walk(path, out);
-    else if (name.endsWith(".html")) out.push(path);
+    // Search-engine verification files (google<id>.html) are not pages.
+    else if (name.endsWith(".html") && !/^google[0-9a-f]+\.html$/.test(name)) out.push(path);
   }
   return out;
 }
