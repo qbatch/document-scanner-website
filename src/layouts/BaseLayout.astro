@@ -3,7 +3,7 @@ import "../styles/global.css";
 import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import { site, siteOrigin } from "../site.config";
-import { defaultLang, htmlLang, ogLocale, type Lang } from "../data/i18n";
+import { defaultLang, htmlLang, isIndexed, ogLocale, type Lang } from "../data/i18n";
 import { content } from "../data/topics";
 
 interface Alternate {
@@ -39,7 +39,8 @@ const {
 const ui = content(lang).ui;
 const canonical = new URL(Astro.url.pathname, siteOrigin).href;
 const ogImage = new URL("/og.png", siteOrigin).href;
-const robots = noindex ? "noindex, follow" : "index, follow, max-image-preview:large";
+const hidden = noindex || !isIndexed(lang);
+const robots = hidden ? "noindex, follow" : "index, follow, max-image-preview:large";
 const serialize = (data: unknown) => JSON.stringify(data).replace(/</g, "\\u003c");
 ---
 
@@ -61,8 +62,8 @@ const serialize = (data: unknown) => JSON.stringify(data).replace(/</g, "\\u003c
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="robots" content={robots} />
-    {!noindex && <link rel="canonical" href={canonical} />}
-    {!noindex && alternates.map((item) => <link rel="alternate" hreflang={item.hreflang} href={item.href} />)}
+    {!hidden && <link rel="canonical" href={canonical} />}
+    {!hidden && alternates.length > 2 && alternates.map((item) => <link rel="alternate" hreflang={item.hreflang} href={item.href} />)}
     <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 
     <meta property="og:site_name" content={site.name} />
