@@ -2,6 +2,13 @@
 export const langs = ["en", "es", "fr", "de", "pt", "it"] as const;
 export type Lang = (typeof langs)[number];
 export const defaultLang: Lang = "en";
+/**
+ * Languages offered to search engines. The others are machine translations nobody has reviewed:
+ * they stay browsable but are `noindex` and left out of the sitemap and hreflang until a native
+ * speaker has read them (seo/PLAN.md, B4).
+ */
+export const indexedLangs: readonly Lang[] = ["en"];
+export const isIndexed = (lang: Lang) => indexedLangs.includes(lang);
 
 export const langNames: Record<Lang, string> = {
   en: "English",

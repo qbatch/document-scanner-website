@@ -1,4 +1,4 @@
-import { defaultLang, guidesSegment, htmlLang, langs, storefront, type Lang } from "./i18n";
+import { defaultLang, guidesSegment, htmlLang, isIndexed, langs, storefront, type Lang } from "./i18n";
 import en from "./content/en.json";
 import es from "./content/es.json";
 import fr from "./content/fr.json";
@@ -112,7 +112,7 @@ export function topicPath(id: TopicId, lang: Lang): string {
 
 /** hreflang set for one page: every language plus x-default (English). */
 export function alternates(pathFor: (lang: Lang) => string, site: URL | string) {
-  const items = langs.map((lang) => ({ hreflang: htmlLang[lang], href: new URL(pathFor(lang), site).href }));
+  const items = langs.filter(isIndexed).map((lang) => ({ hreflang: htmlLang[lang], href: new URL(pathFor(lang), site).href }));
   return [...items, { hreflang: "x-default", href: new URL(pathFor(defaultLang), site).href }];
 }
 
