@@ -1167,7 +1167,7 @@ code {
 
 @media (min-width: 768px) {
   .site-footer__inner {
-    grid-template-columns: 1.4fr repeat(2, minmax(120px, 0.75fr)) 1.2fr;
+    grid-template-columns: 1.4fr repeat(3, minmax(120px, 0.75fr)) 1.2fr;
     gap: var(--space-6) var(--space-8);
     align-items: start;
   }
