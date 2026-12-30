@@ -9,6 +9,13 @@ interface Props {
 
 const { lang } = Astro.props;
 const ui = content(lang).ui;
+/** Lixul's home page and the sister apps' sites: product names, so not translated. */
+const family = [
+  { name: "Lixul", url: "https://lixul.com/" },
+  { name: "Passport Photo Fit", url: "https://passportphotofit.lixul.com/" },
+  { name: "Litenly", url: "https://litenly.lixul.com/" },
+  { name: "Witlet", url: "https://witlet.lixul.com/" },
+];
 ---
 
 <footer class="site-footer">
@@ -33,6 +40,13 @@ const ui = content(lang).ui;
       <p class="footer-col__title">{ui.footerDownload}</p>
       <ul class="footer-menu">
         <li><a href={appStoreLink(lang)} rel="noopener">App Store</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer-col" aria-label="More apps from Lixul">
+      <p class="footer-col__title">More from Lixul</p>
+      <ul class="footer-menu">
+        {family.map((app) => <li><a href={app.url}>{app.name}</a></li>)}
       </ul>
     </nav>
 
